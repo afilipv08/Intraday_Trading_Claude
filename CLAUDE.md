@@ -1,7 +1,8 @@
 # Intraday_Trading_Claude
 
-Dashboard for Filip's daily trading analysis (scheduled task, Mon–Fri 16:45 Europe/Bucharest).
-Since 02.12.2026 the daily run is a **swing** analysis (x2, 100 $ per order); older files are intraday.
+Dashboard for Filip's two separate daily trading analyses (Europe/Bucharest, Mon–Fri):
+- **swing** at 09:17 (x2, 100 $ per order, method „Free-Data Funnel Scoring”) → `*_swing.json`
+- **intraday** at 16:45 (x5, 1% risk per position) → `*_intraday.json`
 Live page: https://afilipv08.github.io/Intraday_Trading_Claude/
 
 ## How a run saves its result
@@ -13,7 +14,7 @@ Live page: https://afilipv08.github.io/Intraday_Trading_Claude/
   The "Publish dashboard" workflow rebuilds `data/index.json` and publishes the site.
 - Do not edit `index.html`, `build_index.py`, the workflow or older data files.
 
-### Swing (current daily run)
+### Swing
 ```json
 {
   "date": "2026-12-02", "time": "16:45", "type": "swing",
@@ -41,7 +42,7 @@ Live page: https://afilipv08.github.io/Intraday_Trading_Claude/
 ```
 `rr` = TP vs SL (T2 = 3R); `t1` = +2R, where the SL moves to entry.
 
-### Intraday (older files)
-Same fields without `t1`, `score`, `pnl_usd`, `watch`, `regime`; uses `risk_pct` instead of `amount_per_order_usd`.
+### Intraday
+Same fields (including the required `model`) without `t1`, `score`, `pnl_usd`, `watch`, `regime`; uses `risk_pct` instead of `amount_per_order_usd`.
 
 `direction` is `long` or `short`. When no position qualifies (or the US market is closed), `positions` is `[]` and `no_trade_reason` explains why.
