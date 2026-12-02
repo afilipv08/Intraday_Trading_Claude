@@ -13,8 +13,9 @@ for f in sorted(DATA.glob('*.json'), reverse=True):
         print(f'skip {f.name}: {exc}')
         continue
     index.append({'file': f.name, 'date': a.get('date'),
-                  'label': f"{a.get('date', '')} {a.get('time', '')} · {a.get('type', '')}",
-                  'positions': [{k: p.get(k) for k in ('ticker', 'direction', 'entry_limit', 'sl', 'tp', 'rr', 'status')}
+                  'type': a.get('type'), 'model': a.get('model'),
+                  'label': f"{a.get('date', '')} {a.get('time', '')} · {a.get('type', '')}" + (f" · {a['model']}" if a.get('model') else ''),
+                  'positions': [{k: p.get(k) for k in ('ticker', 'direction', 'entry_limit', 'sl', 't1', 'tp', 'rr', 'score', 'status')}
                                 for p in a.get('positions', [])]})
 (DATA / 'index.json').write_text(json.dumps(index, ensure_ascii=False), encoding='utf-8')
 print(f'{len(index)} analyses')

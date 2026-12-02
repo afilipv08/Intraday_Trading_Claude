@@ -1,33 +1,47 @@
 # Intraday_Trading_Claude
 
-Dashboard for Filip's daily intraday trading analysis (scheduled task, Mon–Fri 16:45 Europe/Bucharest).
+Dashboard for Filip's daily trading analysis (scheduled task, Mon–Fri 16:45 Europe/Bucharest).
+Since 02.12.2026 the daily run is a **swing** analysis (x2, 100 $ per order); older files are intraday.
 Live page: https://afilipv08.github.io/Intraday_Trading_Claude/
 
 ## How a run saves its result
-- Write ONE file per run: `data/YYYY-MM-DD_HHMM_intraday.json` (launch date and time, Romanian time).
+- Write ONE file per run: `data/YYYY-MM-DD_HHMM_<type>.json`, where `<type>` is `swing` or `intraday` (launch date and time, Romanian time).
+- `model` is REQUIRED: the exact AI model that ran the analysis, as "Name (model-id)", e.g. `"Claude Opus 5.5 (claude-opus-5-5)"`. Take it from your own system information; never guess.
 - Use exactly the format below. Prices in $, percentages as plain numbers. Any value that is not available = `null`, never estimated or invented.
 - Values must be identical to the table saved in Notion (page "Trading").
 - Validate with `python3 -m json.tool <file>`, commit only that file, push directly to `main`.
   The "Publish dashboard" workflow rebuilds `data/index.json` and publishes the site.
 - Do not edit `index.html`, `build_index.py`, the workflow or older data files.
 
+### Swing (current daily run)
 ```json
 {
-  "date": "2026-12-01", "time": "16:45", "type": "intraday",
-  "account_usd": 1000, "risk_pct": 1, "max_leverage": 5,
+  "date": "2026-12-02", "time": "16:45", "type": "swing",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)",
+  "account_usd": 229.84, "amount_per_order_usd": 100, "max_leverage": 2,
+  "regime": "NEUTRAL (+1)",
   "positions": [{
-    "ticker": "LOGI", "name": "Logitech", "direction": "short",
-    "entry_limit": 99.30, "sl": 100.50, "tp": 96.90,
-    "sl_pct": 1.21, "tp_pct": 2.42, "sl_margin_pct": 6.04, "tp_margin_pct": 12.08,
-    "leverage": 5, "rr": 2.0, "amount_usd": 165.5,
-    "cancel_by": "2026-12-01 19:00", "close_by": "2026-12-01 22:45",
+    "ticker": "ABBV", "name": "AbbVie", "direction": "long", "sector": "XLV",
+    "score": 1.25, "score_detail": "Q +2 · P 0 · T +1 · S +2",
+    "entry_limit": 284.00, "sl": 273.20, "t1": 305.60, "tp": 316.40,
+    "sl_pct": 3.80, "tp_pct": 11.41, "sl_margin_pct": 7.61, "tp_margin_pct": 22.82,
+    "leverage": 2, "rr": 3.0, "amount_usd": 100,
+    "pnl_usd": {"sl": -7.91, "t1": 14.91, "tp": 22.52},
+    "costs": "comision 0,30 $ + spread 0,08 $; overnight 0,06 $/noapte",
+    "cancel_by": "2026-12-04 22:45", "close_by": "2027-01-14 22:45",
     "catalyst": "…", "technical": "…", "risk": "…", "status": "în așteptare"
   }],
+  "watch": [{"ticker": "AMGN", "score": 0.95, "trigger": "…"}],
   "no_trade_reason": null,
-  "existing": [{"item": "LOGI short limită 99,30", "action": "…"}],
+  "existing": [{"item": "ABBV long MIT 284,00", "action": "păstrează"}],
   "data_gaps": [],
   "sources": [{"title": "…", "url": "https://…"}],
   "notion_url": "https://app.notion.com/p/…"
 }
 ```
+`rr` = TP vs SL (T2 = 3R); `t1` = +2R, where the SL moves to entry.
+
+### Intraday (older files)
+Same fields without `t1`, `score`, `pnl_usd`, `watch`, `regime`; uses `risk_pct` instead of `amount_per_order_usd`.
+
 `direction` is `long` or `short`. When no position qualifies (or the US market is closed), `positions` is `[]` and `no_trade_reason` explains why.

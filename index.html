@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Dashivo · Trading zilnic</title>
+<title>Dashivo · Trading Claude</title>
 
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
 <style>
@@ -38,7 +38,7 @@ a{color:var(--accent)}
 </head>
 <body>
 <header>
-  <h1>Trading zilnic · Claude</h1>
+  <h1>Trading · Claude (intraday & swing)</h1>
   <select id="pick" aria-label="Alege analiza"></select>
   
 </header>
@@ -52,7 +52,7 @@ const pct = v => (v === null || v === undefined || v === '') ? '—' : num(v) + 
 async function load() {
   let list = [];
   try { list = await (await fetch('data/index.json', {cache: 'no-store'})).json(); } catch (e) {}
-  if (!list.length) { $('#app').innerHTML = '<div class="card">Nicio analiză încă. Prima apare după rularea de la 16:45 (L–V).</div>'; return; }
+  if (!list.length) { $('#app').innerHTML = '<div class="card">Nicio analiză încă. Prima apare după următoarea rulare (L–V, 16:45).</div>'; return; }
   $('#pick').innerHTML = list.map((f, i) => `<option value="${esc(f.file)}">${esc(f.label)}</option>`).join('');
   $('#pick').onchange = () => show($('#pick').value);
   renderHistory(list);
@@ -61,8 +61,8 @@ async function load() {
 
 let HISTORY = '';
 function renderHistory(list) {
-  const rows = list.flatMap(f => (f.positions || []).map(p => `<tr><td>${esc(f.date)}</td><td><b>${esc(p.ticker)}</b></td><td><span class="pill ${p.direction === 'short' ? 'short' : 'long'}">${esc(p.direction)}</span></td><td class="num">${num(p.entry_limit)}</td><td class="num">${num(p.sl)}</td><td class="num">${num(p.tp)}</td><td class="num">${num(p.rr)}</td><td>${esc(p.status)}</td></tr>`));
-  HISTORY = `<div class="card"><h2>Istoric recomandări (${rows.length})</h2><div class="tbl"><table><tr><th>Data</th><th>Acțiune</th><th>Direcție</th><th>Intrare</th><th>SL</th><th>TP</th><th>C/R</th><th>Status</th></tr>${rows.join('')}</table></div></div>`;
+  const rows = list.flatMap(f => (f.positions || []).map(p => `<tr><td>${esc(f.date)}</td><td>${esc(f.type)}</td><td>${esc(f.model)}</td><td><b>${esc(p.ticker)}</b></td><td><span class="pill ${p.direction === 'short' ? 'short' : 'long'}">${esc(p.direction)}</span></td><td class="num">${num(p.entry_limit)}</td><td class="num">${num(p.sl)}</td><td class="num">${num(p.t1)}</td><td class="num">${num(p.tp)}</td><td class="num">${num(p.rr)}</td><td class="num">${num(p.score)}</td><td>${esc(p.status)}</td></tr>`));
+  HISTORY = `<div class="card"><h2>Istoric recomandări (${rows.length})</h2><div class="tbl"><table><tr><th>Data</th><th>Tip</th><th>Model AI</th><th>Acțiune</th><th>Direcție</th><th>Intrare</th><th>SL</th><th>T1</th><th>TP</th><th>C/R</th><th>Scor</th><th>Status</th></tr>${rows.join('')}</table></div></div>`;
 }
 
 async function show(file) {
@@ -73,18 +73,20 @@ async function show(file) {
   const kpis = `<div class="kpis">
     <div class="kpi"><span>Analiză</span><b>${esc(a.date)} ${esc(a.time)}</b></div>
     <div class="kpi"><span>Tip</span><b>${esc(a.type)}</b></div>
+    <div class="kpi"><span>Model AI</span><b>${esc(a.model)}</b></div>
     <div class="kpi"><span>Cont</span><b>${num(a.account_usd, 0)} $</b></div>
-    <div class="kpi"><span>Risc / poziție</span><b>${pct(a.risk_pct)}</b></div>
+    ${a.amount_per_order_usd != null ? `<div class="kpi"><span>Sumă / ordin</span><b>${num(a.amount_per_order_usd)} $</b></div>` : `<div class="kpi"><span>Risc / poziție</span><b>${pct(a.risk_pct)}</b></div>`}
+    ${a.regime ? `<div class="kpi"><span>Regim piață</span><b>${esc(a.regime)}</b></div>` : ''}
     <div class="kpi"><span>Levier max</span><b>x${num(a.max_leverage, 0)}</b></div>
     <div class="kpi"><span>Poziții propuse</span><b>${P.length}</b></div></div>`;
   const table = P.length ? `<div class="card"><h2>Poziții</h2><div class="tbl"><table>
-    <tr><th>Acțiune</th><th>Direcție</th><th>Intrare limită</th><th>SL</th><th>TP</th><th>SL % preț / marjă</th><th>TP % preț / marjă</th><th>Levier</th><th>C/R</th><th>Sumă investită</th><th>Anulare ordin</th><th>Închidere</th><th>Status</th></tr>
+    <tr><th>Acțiune</th><th>Direcție</th><th>Intrare limită</th><th>SL</th><th>T1</th><th>TP</th><th>SL % preț / marjă</th><th>TP % preț / marjă</th><th>Levier</th><th>C/R</th><th>Scor</th><th>Sumă investită</th><th>Anulare ordin</th><th>Închidere</th><th>Status</th></tr>
     ${P.map(p => `<tr><td><b>${esc(p.ticker)}</b> <span class="muted">${esc(p.name || '')}</span></td><td><span class="pill ${p.direction === 'short' ? 'short' : 'long'}">${esc(p.direction)}</span></td>
-    <td class="num">${num(p.entry_limit)}</td><td class="num">${num(p.sl)}</td><td class="num">${num(p.tp)}</td>
+    <td class="num">${num(p.entry_limit)}</td><td class="num">${num(p.sl)}</td><td class="num">${num(p.t1)}</td><td class="num">${num(p.tp)}</td>
     <td class="num">${pct(p.sl_pct)} / ${pct(p.sl_margin_pct)}</td><td class="num">${pct(p.tp_pct)} / ${pct(p.tp_margin_pct)}</td>
-    <td class="num">x${num(p.leverage, 0)}</td><td class="num">${num(p.rr)}</td><td class="num">${num(p.amount_usd)} $</td>
+    <td class="num">x${num(p.leverage, 0)}</td><td class="num">${num(p.rr)}</td><td class="num">${num(p.score)}</td><td class="num">${num(p.amount_usd)} $</td>
     <td>${esc(p.cancel_by)}</td><td>${esc(p.close_by)}</td><td>${esc(p.status)}</td></tr>`).join('')}</table></div>
-    ${P.map(p => `<div class="pos"><h3>${esc(p.ticker)} · ${esc(p.direction)}</h3><div><b>Catalizator:</b> ${esc(p.catalyst)}</div><div><b>Nivel tehnic:</b> ${esc(p.technical)}</div><div><b>Risc principal:</b> ${esc(p.risk)}</div></div>`).join('')}</div>`
+    ${P.map(p => `<div class="pos"><h3>${esc(p.ticker)} · ${esc(p.direction)}</h3><div><b>Catalizator:</b> ${esc(p.catalyst)}</div><div><b>Nivel tehnic:</b> ${esc(p.technical)}</div><div><b>Risc principal:</b> ${esc(p.risk)}</div>${p.pnl_usd ? `<div><b>La ${num(p.amount_usd)} $:</b> SL ${num(p.pnl_usd.sl)} $ · T1 +${num(p.pnl_usd.t1)} $ · TP +${num(p.pnl_usd.tp)} $</div>` : ''}</div>`).join('')}</div>`
     : `<div class="card"><h2>Nicio poziție azi</h2><p>${esc(a.no_trade_reason || 'Niciun candidat nu a îndeplinit criteriile.')}</p></div>`;
   const existing = (a.existing || []).length ? `<div class="card"><h2>Poziții / ordine deja active</h2><ul>${a.existing.map(e => `<li><b>${esc(e.item)}</b> — ${esc(e.action)}</li>`).join('')}</ul></div>` : '';
   const src = (a.sources || []).length ? `<div class="card"><h2>Surse</h2><ul>${a.sources.map(s => `<li>${s.url ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title || s.url)}</a>` : esc(s.title)}</li>`).join('')}</ul>${a.notion_url ? `<p>Pagina Notion: <a href="${esc(a.notion_url)}" target="_blank" rel="noopener">deschide</a></p>` : ''}</div>` : '';
