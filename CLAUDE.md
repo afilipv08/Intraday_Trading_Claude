@@ -1,12 +1,14 @@
 # Intraday_Trading_Claude
 
 Dashboard for Filip's two separate daily trading analyses (Europe/Bucharest, Mon–Fri):
-- **swing** at 09:17 (x2, 100 $ per order, method „Free-Data Funnel Scoring”) → `*_swing.json`
-- **intraday** at 16:45 (x5, 1% risk per position) → `*_intraday.json`
+- **swing** at 09:17 (x2, 100 $ per order, method „Free-Data Funnel Scoring”) → `Trading_Swing_YYYY-MM-DD_HHMM.json` (scheduled task `Trading_Swing_0917`, Notion page `Trading_Swing_DD.MM.YYYY`)
+- **intraday** at 16:45 (x5, 1% risk per position) → `Trading_Intraday_YYYY-MM-DD_HHMM.json` (scheduled task `Trading_Intraday_1645`, Notion page `Trading_Intraday_DD.MM.YYYY`)
+
+Naming is the same everywhere: `Trading_<Type>_<details>` (evening check: `Trading_Verificare_2315`, Notion `Trading_Verificare_DD.MM.YYYY`).
 Live page: https://afilipv08.github.io/Intraday_Trading_Claude/
 
 ## How a run saves its result
-- Write ONE file per run: `data/YYYY-MM-DD_HHMM_<type>.json`, where `<type>` is `swing` or `intraday` (launch date and time, Romanian time).
+- Write ONE file per run: `data/Trading_Swing_YYYY-MM-DD_HHMM.json` or `data/Trading_Intraday_YYYY-MM-DD_HHMM.json` (launch date and time, Romanian time). Older files named `YYYY-MM-DD_HHMM_<type>.json` stay as they are.
 - `model` is REQUIRED: the exact AI model that ran the analysis, as "Name (model-id)", e.g. `"Claude Opus 5.5 (claude-opus-5-5)"`. Take it from your own system information; never guess.
 - Use exactly the format below. Prices in $, percentages as plain numbers. Any value that is not available = `null`, never estimated or invented.
 - Values must be identical to the table saved in Notion (page "Trading").

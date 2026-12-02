@@ -4,7 +4,8 @@ from pathlib import Path
 
 DATA = Path(__file__).resolve().parent / 'data'
 index = []
-for f in sorted(DATA.glob('*.json'), reverse=True):
+items = []
+for f in DATA.glob('*.json'):
     if f.name == 'index.json':
         continue
     try:
@@ -12,6 +13,10 @@ for f in sorted(DATA.glob('*.json'), reverse=True):
     except ValueError as exc:
         print(f'skip {f.name}: {exc}')
         continue
+    items.append((f, a))
+# newest first by analysis date/time (file names start with Trading_Swing_ / Trading_Intraday_)
+items.sort(key=lambda fa: (str(fa[1].get('date', '')), str(fa[1].get('time', '')), fa[0].name), reverse=True)
+for f, a in items:
     index.append({'file': f.name, 'date': a.get('date'),
                   'type': a.get('type'), 'model': a.get('model'),
                   'label': f"{a.get('date', '')} {a.get('time', '')} · {a.get('type', '')}" + (f" · {a['model']}" if a.get('model') else ''),
