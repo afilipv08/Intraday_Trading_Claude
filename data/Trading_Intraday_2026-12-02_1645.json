@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-02", "time": "16:45", "type": "intraday",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)",
+  "account_usd": 234.11, "risk_pct": 1, "max_leverage": 5,
+  "positions": [
+    {
+      "ticker": "MDB", "name": "MongoDB", "direction": "short", "sector": "XLK",
+      "score_detail": null,
+      "entry_limit": 289.00, "sl": 293.50, "tp": 280.00,
+      "sl_pct": 1.56, "tp_pct": 3.11, "sl_margin_pct": 7.79, "tp_margin_pct": 15.57,
+      "leverage": 5, "rr": 2.0, "amount_usd": 27.40,
+      "costs": "comision ≈ 0,21 $ (0,15% din expunere, rata din previzualizările eToro de pe 01.12) + spread live 0,75 $ (16:53); fără overnight (închidere în aceeași zi)",
+      "cancel_by": "2026-12-02 18:45", "close_by": "2026-12-02 22:45",
+      "catalyst": "Rezultate Q3 (an fiscal 2027) aseară: venituri 781,7 mil. $ (consens 761,75), EPS ajustat 1,68 $ (consens 1,61), dar Atlas +29% fără accelerare, cei mai puțini clienți Atlas noi din ultimii 2 ani (≈ 1.300), ghidaj Atlas Q4 ≈ 26%; acțiunea −14,7% (închidere anterioară 336,00).",
+      "technical": "Minim 279,05 la 16:35 (sub minimul din 20.11, 281,58); revenire la 291,19 (16:39), apoi maxime descrescătoare 289,79 → 289,23 → 287,05. Short la 289,00; SL peste 291,19 și 293,37 (maximul de la 16:31); TP 280,00, deasupra minimului zilei.",
+      "risk": "Cumpărători pe scădere și acoperire de short-uri după −15%; sentimentul pe software înaintea rezultatelor Salesforce și Snowflake (după închidere); spread larg 0,51–0,75 $.",
+      "status": "în așteptare"
+    },
+    {
+      "ticker": "MRVL", "name": "Marvell Technology", "direction": "long", "sector": "XLK",
+      "score_detail": null,
+      "entry_limit": 152.00, "sl": 150.20, "tp": 155.60,
+      "sl_pct": 1.18, "tp_pct": 2.37, "sl_margin_pct": 5.92, "tp_margin_pct": 11.84,
+      "leverage": 5, "rr": 2.0, "amount_usd": 35.00,
+      "costs": "comision ≈ 0,26 $ (0,15% din expunere, rata din previzualizările eToro de pe 01.12) + spread live 0,25 $ (16:53); fără overnight (închidere în aceeași zi)",
+      "cancel_by": "2026-12-02 18:45", "close_by": "2026-12-02 22:45",
+      "catalyst": "Rezultate Q3 (an fiscal 2027) aseară: venituri ≈ 3,15 mld. $ (+52%), ghidaj Q4 ≈ 3,90 mld. $ (așteptat 3,73), țintă an fiscal 2028 ridicată la 22 mld. $; −8% în premarket (calendarul achiziției Lumentum amânat), scădere recuperată integral după deschidere.",
+      "technical": "Deschidere 144,03 → 153,11 (16:40); retragere la 150,37 cu minime crescătoare 150,44 și 150,50; trecere peste închiderea anterioară 153,67 și retest reușit (153,70 la 16:51); maxim 154,56. Long la 152,00 (consolidarea 151,9–153,2, ≈ 61,8% din urcarea 150,37 → 154,56); SL sub 150,37; TP sub maximul de ieri 156,12.",
+      "risk": "Semiconductori slabi azi (NVDA −3,3%, INTC −4%, CRDO −7%, ALAB −10%); titluri din audierea cu ușile închise a lui Tim Teter (Nvidia) sau despre aprobările pentru Lumentum.",
+      "status": "în așteptare"
+    }
+  ],
+  "no_trade_reason": null,
+  "existing": [
+    {"item": "Intraday: nicio poziție și niciun ordin în așteptare în eToro (ordinele AMD, MSFT, DELL, RBRK din 01.12 anulate sau expirate)", "action": "nimic de făcut"},
+    {"item": "ABBV long x2, 100 $ (swing, deschis 01.12 la 284,00; acum 290,61)", "action": "doar menționat – gestionat de rutina swing"}
+  ],
+  "data_gaps": [
+    "Comisionul eToro nu a fost citit live (prepare-trade interzis în această rulare); s-a folosit rata de 0,15% din expunere din previzualizările eToro de pe 01.12",
+    "Cifra ADP din 02.12 nu a fost găsită",
+    "Alunecarea la SL nu e inclusă în calculul riscului"
+  ],
+  "sources": [
+    {"title": "eToro – cont, poziții, ordine, cotații live și lumânări 1 min / 5 min / zilnice (16:45–16:53)", "url": null},
+    {"title": "Yahoo Finance – Premarket movers: Nvidia slides, GitLab jumps, MongoDB sinks", "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-nvidia-slides-gitlab-125701589.html"},
+    {"title": "Yahoo Finance / 24/7 Wall St. – MongoDB Added Its Fewest Atlas Customers in 2 Years", "url": "https://finance.yahoo.com/markets/stocks/articles/mongodb-added-fewest-atlas-customers-123809091.html"},
+    {"title": "Blockonomi – Why Is Marvell (MRVL) Stock Down 7% After a Beat and Higher Guidance?", "url": "https://blockonomi.com/why-is-marvell-mrvl-stock-down-7-after-a-beat-and-higher-guidance/"},
+    {"title": "Premarket Daily – Marvell's soft outlook and $95 oil", "url": "https://premarketdaily.com/2026/12/02/marvells-soft-outlook-and-95-oil-put-nasdaq-futures-on-the-defensive/"},
+    {"title": "moomoo – The Capital Breakdown, 02.12.2026", "url": "https://www.moomoo.com/community/feed/the-capital-breakdown-wednesday-december-2-2026-117716352630789"},
+    {"title": "Investing.com – ADP jobs report and oil inventories headline Wednesday's economic slate", "url": "https://ph.investing.com/news/stock-market-news/adp-jobs-report-and-oil-inventories-headline-wednesdays-economic-slate-93CH-2728929"},
+    {"title": "Seeking Alpha – Biggest stock movers Wednesday: GTLB, CRDO, MRVL", "url": "https://seekingalpha.com/news/4678525-biggest-stock-movers-wednesday-gtlb-crdo-mrvl-and-more"},
+    {"title": "Stocktwits – House committee steps up Nvidia investigation (Teter, 02.12)", "url": "https://stocktwits.com/news-articles/markets/equity/nvda-stock-set-for-fifth-day-lower-house-committee-goes-steps-up-nvidia-investigation-asks-kress-to-testify/cNbg7AjR9LD"},
+    {"title": "SquawkNews – LiveCast 02.12.2026", "url": "https://squawknews.com/brief/livecast/2026-12-02"}
+  ],
+  "notion_url": "https://app.notion.com/p/42a717110103812ebca4d8b8aa1b31ca"
+}
