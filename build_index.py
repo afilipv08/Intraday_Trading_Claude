@@ -6,7 +6,7 @@ DATA = Path(__file__).resolve().parent / 'data'
 index = []
 items = []
 for f in DATA.glob('*.json'):
-    if f.name == 'index.json':
+    if f.name in ('index.json', 'results.json'):
         continue
     try:
         a = json.loads(f.read_text(encoding='utf-8'))

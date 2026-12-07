@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-03",
+  "time": "01:42",
+  "type": "swing",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)",
+  "account_usd": 230.83,
+  "amount_per_order_usd": 100,
+  "max_leverage": 2,
+  "regime": "NEUTRAL (+1)",
+  "positions": [],
+  "watch": [
+    {
+      "ticker": "TMO",
+      "score": 0.65,
+      "trigger": "Q ≥ +1 la rezultatele Q4 și volum ≥ 1,5× la un setup nou"
+    },
+    {
+      "ticker": "IDXX",
+      "score": 1.0,
+      "trigger": "închidere peste 727,15 cu volum ≥ 1,5×"
+    },
+    {
+      "ticker": "LLY",
+      "score": 1.0,
+      "trigger": "închidere peste 1.489,25 sau retragere la MA50 ≈ 1.300,75"
+    },
+    {
+      "ticker": "REGN",
+      "score": 1.0,
+      "trigger": "închidere peste 1.013,13 sau retragere la MA50 ≈ 852,50"
+    }
+  ],
+  "no_trade_reason": "Niciun candidat nu atinge pragul BUY 1,2.",
+  "existing": [
+    {
+      "item": "ABBV long x2",
+      "action": "păstrează"
+    }
+  ],
+  "data_gaps": [
+    "Fișier completat ulterior (07.12.2026) din pagina Notion a analizei; detaliile complete sunt acolo"
+  ],
+  "sources": [],
+  "notion_url": "https://app.notion.com/p/42b717110103813ea6bbeec0c041ec19"
+}

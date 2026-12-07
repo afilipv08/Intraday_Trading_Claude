@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-03",
+  "time": "09:19",
+  "type": "swing",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)",
+  "account_usd": 228.97,
+  "amount_per_order_usd": 100,
+  "max_leverage": 2,
+  "regime": "NEUTRAL (+1)",
+  "positions": [
+    {
+      "ticker": "TMO",
+      "name": "Thermo Fisher",
+      "direction": "long",
+      "sector": "XLV",
+      "score": 0.65,
+      "score_detail": "Q 0 · P ≤0 · T +1 · S +2",
+      "entry_limit": 685.0,
+      "sl": 658.0,
+      "t1": 739.0,
+      "tp": 766.0,
+      "sl_pct": 3.94,
+      "tp_pct": 11.82,
+      "sl_margin_pct": 7.88,
+      "tp_margin_pct": 23.65,
+      "leverage": 2,
+      "rr": 3.0,
+      "amount_usd": 100,
+      "pnl_usd": {
+        "sl": -7.88,
+        "t1": 15.77,
+        "tp": 23.65
+      },
+      "costs": "0,47 $ la deschidere + 0,06 $/noapte",
+      "cancel_by": "2026-12-07 22:45",
+      "close_by": "2027-01-19 22:45",
+      "catalyst": "Ordin manual la cererea lui Filip, sub pragul metodei",
+      "technical": "Intrare în zona MA50 (680,34); SL sub minimul setup-ului (660,64)",
+      "risk": "Scor 0,65, sub pragul BUY 1,2",
+      "status": "în așteptare"
+    }
+  ],
+  "watch": [],
+  "no_trade_reason": null,
+  "existing": [
+    {
+      "item": "ABBV long x2",
+      "action": "păstrează"
+    }
+  ],
+  "data_gaps": [
+    "Fișier completat ulterior (07.12.2026) din pagina Notion a analizei; detaliile complete sunt acolo"
+  ],
+  "sources": [],
+  "notion_url": "https://app.notion.com/p/42b717110103810ea7dedfe68bdda8be"
+}

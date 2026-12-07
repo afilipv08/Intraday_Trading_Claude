@@ -15,6 +15,7 @@ Live page: https://afilipv08.github.io/Intraday_Trading_Claude/
 - Validate with `python3 -m json.tool <file>`, commit only that file, push directly to `main`.
   The "Publish dashboard" workflow rebuilds `data/index.json` and publishes the site.
 - Do not edit `index.html`, `build_index.py`, the workflow or older data files.
+- Exception: the evening check (`Trading_Verificare_2315`) updates `data/results.json` (format below).
 
 ### Swing
 ```json
@@ -48,3 +49,17 @@ Live page: https://afilipv08.github.io/Intraday_Trading_Claude/
 Same fields (including the required `model`) without `t1`, `score`, `pnl_usd`, `watch`, `regime`; uses `risk_pct` instead of `amount_per_order_usd`.
 
 `direction` is `long` or `short`. When no position qualifies (or the US market is closed), `positions` is `[]` and `no_trade_reason` explains why.
+
+## Results (`data/results.json`, written by `Trading_Verificare_2315`)
+```json
+{"updated": "YYYY-MM-DD HH:MM", "items": [{
+  "file": "Trading_Intraday_2026-12-07_1645.json", "ticker": "SHOP",
+  "placed": false, "state": "expirat", "outcome": "sl", "r": -1, "margin_pct": -4.41,
+  "pnl_usd": null, "price": null, "fill": null, "note": "short, max 100 chars",
+  "checked": "2026-12-07", "url": "https://app.notion.com/p/…"}]}
+```
+- One item per (`file`, `ticker`): update it, never duplicate or delete others.
+- `state`: `în așteptare` | `deschis` | `închis` | `expirat` | `anulat`.
+- `outcome`: `tp` | `sl` | `be` | `time` (closed at deadline) | `manual` | `no_entry` | `open` | `pending`.
+- `placed: false` = hypothetical (order never sent): `r` and `margin_pct` are simulated, `pnl_usd` is null.
+- `placed: true` = real eToro position. Do not add manual trades without a plan, transfers or balances: the page is public.
