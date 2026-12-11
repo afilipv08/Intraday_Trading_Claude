@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dashivo · Trading Claude</title>
+<style>
+:root{--bg:#f6f4f2;--panel:#fff;--soft:#f1edea;--line:#e4deda;--text:#1d1b19;--muted:#6f6862;--accent:#c8000a;--green:#16794a;--red:#b42318;--amber:#a15c00}
+:root[data-theme=dark]{--bg:#121110;--panel:#1c1a19;--soft:#262321;--line:#34302d;--text:#f1edea;--muted:#a59d96;--accent:#ff4d55;--green:#4cc38a;--red:#ff7b72;--amber:#e6a23c}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:14px/1.45 Inter,system-ui,sans-serif}
+header{position:sticky;top:0;z-index:5;background:var(--panel);border-bottom:1px solid var(--line)}
+.top,nav,main{max-width:1000px;margin:0 auto}
+.top{display:flex;align-items:center;gap:8px;padding:10px 14px}
+.top h1{font-size:17px;margin:0;flex:1}.top h1 b{color:var(--accent)}
+nav{display:flex;gap:6px;flex-wrap:wrap;padding:0 14px 10px}
+button,.btn,select,input{font:inherit;color:var(--text);background:var(--soft);border:1px solid var(--line);border-radius:9px;padding:7px 11px;text-decoration:none}
+button,.btn{cursor:pointer;white-space:nowrap}
+button:hover,.btn:hover{border-color:var(--accent)}
+button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+main{padding:14px}
+.grid{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+.kpis{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));margin-bottom:12px}
+.card,.kpi{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px;min-width:0}
+.card{margin-bottom:10px}.grid .card{margin:0}
+.kpi span{color:var(--muted);font-size:12px}.kpi b{display:block;font-size:22px}
+.row{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.sp{flex:1}
+h2{font-size:14px;margin:16px 0 8px}
+.pill{display:inline-block;padding:2px 8px;border-radius:99px;font-size:12px;font-weight:700;background:var(--soft)}
+.g{color:var(--green)}.r{color:var(--red)}.a{color:var(--amber)}.m{color:var(--muted)}
+[data-tip]{cursor:help}
+button[data-tip]{cursor:pointer}
+#tip{position:fixed;z-index:20;max-width:280px;background:#1d1b19;color:#fff;border-radius:9px;padding:8px 10px;font-size:12.5px;pointer-events:none;display:none;white-space:pre-line}
+.ladder{position:relative;height:46px;margin:12px 6px 4px}
+.ladder .bar{position:absolute;top:18px;height:6px;border-radius:4px}
+.mk{position:absolute;top:12px;width:4px;height:18px;margin-left:-2px;border-radius:2px;background:var(--text)}
+.mk small{position:absolute;left:50%;transform:translateX(-50%);font-size:10.5px;white-space:nowrap;color:var(--muted);top:19px}
+.mk.up small{top:-15px}
+.dot{position:absolute;top:14px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--accent);border:2px solid var(--panel)}
+.more{margin-top:8px;padding:8px 10px;background:var(--soft);border-radius:9px;font-size:13px;overflow-wrap:anywhere}
+.tbl{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{padding:7px 8px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+th{cursor:pointer;color:var(--muted);font-size:12px}
+label{display:block;font-size:12px;color:var(--muted)}label input,label select{width:100%;margin-top:3px}
+a{color:var(--accent)}
+svg{width:100%;height:auto;display:block}
+</style>
+</head>
+<body>
+<header>
+  <div class="top"><h1><b>Dashivo</b> · Trading</h1>
+    <span class="pill" id="fresh"></span>
+    <button id="reload" data-tip="Reîncarcă datele publicate">↻</button>
+    <button id="theme" data-tip="Luminos / întunecat">◐</button></div>
+  <nav id="nav"></nav>
+</header>
+<main id="app"><p class="m">Se încarcă…</p></main>
+<div id="tip" role="tooltip"></div>
+<script>
+const $ = s => document.querySelector(s);
+const esc = v => String(v ?? '—').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const has = v => v !== null && v !== undefined && v !== '';
+const num = (v, d = 2) => !has(v) ? '—' : typeof v === 'number' ? v.toLocaleString('ro-RO', {maximumFractionDigits: d}) : esc(v);
+const sign = (v, u = '') => !has(v) ? '—' : (v > 0 ? '+' : '') + num(v) + u;
+const day = d => d ? d.slice(8, 10) + '.' + d.slice(5, 7) : '—';
+const tip = t => `data-tip="${esc(t)}" tabindex="0"`;
+const link = (u, t) => /^https?:\/\//.test(u || '') ? `<a class="btn" href="${esc(u)}" target="_blank" rel="noopener">${t}</a>` : '';
+const store = {get(k){try{return localStorage.getItem(k)}catch(e){return null}}, set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+
+const PAGES = [['azi','🏠 Azi'],['rezultate','✅ Rezultate'],['analize','📅 Analize'],['watch','👀 Watch'],['calc','🧮 Calculator'],['ghid','❓ Ghid']];
+const OUT = {tp:['TP ✓','g','Ținta de profit atinsă'], sl:['SL ✕','r','Stop-loss atins'], be:['0R','a','Ieșire la prețul de intrare'], time:['Termen','a','Închis la termenul limită'], manual:['Manual','a','Închis manual'], no_entry:['Neintrat','m','Prețul de intrare nu a fost atins sau ordinul a fost anulat'], open:['Deschis','a','Poziție reală deschisă'], pending:['Neverificat','m','Așteaptă verificarea de la 23:15']};
+let A = [], R = {items: []}, F = {type:'toate', out:'toate', q:''}, SORT = ['date', -1], SEL = null, CALC = null;
+
+const resOf = (a, p) => R.items.find(i => i.file === a.file && i.ticker === p.ticker) || {outcome:'pending', placed:false};
+const rows = () => A.flatMap(a => (a.positions || []).map(p => ({a, p, x: resOf(a, p)})));
+const badge = x => { const o = OUT[x.outcome] || OUT.pending;
+  const sim = !x.placed && ['tp','sl','be','time'].includes(x.outcome);
+  return `<span class="pill ${o[1]}" ${tip(o[2] + (sim ? '\nSIMULAT: ordinul nu a fost plasat.' : '') + (x.note ? '\n' + x.note : ''))}>${o[0]}${sim ? ' · sim' : ''}</span>`; };
+
+async function json(f){ const r = await fetch('data/' + f, {cache:'no-store'}); if (!r.ok) throw new Error(f); return r.json(); }
+async function load(){
+  try {
+    const list = await json('index.json');
+    A = (await Promise.all(list.map(f => json(f.file).then(a => ({...a, file: f.file})).catch(() => null)))).filter(Boolean);
+  } catch (e) { $('#app').innerHTML = '<div class="card">Datele nu pot fi citite. Încearcă ↻.</div>'; return; }
+  R = await json('results.json').catch(() => ({items: []}));
+  $('#fresh').textContent = R.updated ? '✓ ' + day(R.updated) + ' ' + R.updated.slice(11) : 'neverificat';
+  $('#fresh').dataset.tip = 'Ultima verificare a rezultatelor.\nSe face automat L–V la 23:15 (ora României).';
+  render();
+}
+
+function ladder(p, x){
+  const pts = [['SL', p.sl], ['In', p.entry_limit], ['T1', p.t1], ['TP', p.tp]].filter(q => typeof q[1] === 'number');
+  if (pts.length < 3) return '';
+  const all = pts.map(q => q[1]).concat(x.price ? [x.price] : []);
+  const lo = Math.min(...all), hi = Math.max(...all), flip = p.direction === 'short';
+  const pos = v => { const k = (v - lo) / (hi - lo || 1) * 100; return flip ? 100 - k : k; };
+  const seg = (u, v, c) => `<div class="bar" style="left:${Math.min(pos(u),pos(v))}%;width:${Math.abs(pos(v)-pos(u))}%;background:var(--${c});opacity:.35"></div>`;
+  return `<div class="ladder">${seg(p.sl, p.entry_limit, 'red')}${seg(p.entry_limit, p.tp, 'green')}${pts.map(([n,v]) => `<div class="mk ${n === 'In' || n === 'T1' ? 'up' : ''}" style="left:${pos(v)}%" ${tip(n + ': ' + num(v))}><small>${n}</small></div>`).join('')}${x.price ? `<div class="dot" style="left:${pos(x.price)}%" ${tip('Preț la verificare: ' + num(x.price))}></div>` : ''}</div>`;
+}
+
+function card({a, p, x}){
+  const id = a.file + '|' + p.ticker;
+  const money = x.pnl_usd != null ? sign(x.pnl_usd, ' $') : x.margin_pct != null ? sign(x.margin_pct, '%') : '';
+  return `<article class="card"><div class="row">
+    <b style="font-size:17px" ${tip((p.name || p.ticker) + (p.sector ? '\nSector ' + p.sector : ''))}>${esc(p.ticker)}</b>
+    <span class="pill ${p.direction === 'short' ? 'r' : 'g'}">${p.direction === 'short' ? '▼ short' : '▲ long'}</span>
+    <span class="pill m">${esc(a.type)} · ${day(a.date)}</span><span class="sp"></span>
+    ${money ? `<b class="${(x.pnl_usd ?? x.margin_pct) >= 0 ? 'g' : 'r'}" ${tip(x.placed ? 'Rezultat real, nerealizat cât timp e deschisă' : 'Simulat, % din marjă, fără costuri')}>${money}</b>` : ''}${badge(x)}</div>
+    ${ladder(p, x)}
+    <div class="row" style="margin-top:10px">
+      <span ${tip('Intrare / SL / TP')}>${num(p.entry_limit)} · <span class="r">${num(p.sl)}</span> · <span class="g">${num(p.tp)}</span></span><span class="sp"></span>
+      <span class="m" ${tip(`x${p.leverage} levier\nSumă: ${num(p.amount_usd)} $\nSL ${num(p.sl_margin_pct)}% din marjă\nTP ${num(p.tp_margin_pct)}% din marjă${p.score != null ? '\nScor ' + num(p.score) : ''}\nAnulare: ${p.cancel_by || '—'}\nÎnchidere: ${p.close_by || '—'}`)}>ⓘ x${num(p.leverage,0)} · ${num(p.amount_usd)} $</span></div>
+    <div class="row" style="margin-top:8px">
+      <button data-more="catalyst" data-id="${esc(id)}">De ce</button><button data-more="technical" data-id="${esc(id)}">Grafic</button>
+      <button data-more="risk" data-id="${esc(id)}">Risc</button><button data-more="costs" data-id="${esc(id)}">Costuri</button>
+      <button data-calc="${esc(id)}" data-tip="Deschide în calculator">🧮</button><button data-copy="${esc(id)}" data-tip="Copiază nivelurile">📋</button>
+      ${link(x.url, '🔎')}</div><div class="more" hidden></div></article>`;
+}
+
+function stats(){
+  const all = rows(), intr = all.filter(q => q.a.type === 'intraday');
+  const done = intr.filter(q => typeof q.x.r === 'number').sort((u,v) => u.a.date.localeCompare(v.a.date));
+  return {all, intr, done, wins: done.filter(q => q.x.r > 0).length, R: done.reduce((s,q) => s + q.x.r, 0),
+    placed: intr.filter(q => q.x.placed).length, open: all.filter(q => q.x.outcome === 'open')};
+}
+const kpi = (l, v, t, c = '') => `<div class="kpi" ${tip(t)}><span>${l} ⓘ</span><b class="${c}">${v}</b></div>`;
+function kpis(){
+  const s = stats(), pnl = s.open.reduce((t,q) => t + (q.x.pnl_usd || 0), 0);
+  return `<div class="kpis">${kpi('Total simulat', sign(s.R, 'R'), 'Intraday. 1R = riscul până la SL.\nOrdinele nu au fost plasate, costurile nu sunt incluse.', s.R >= 0 ? 'g' : 'r')}
+  ${kpi('Rată câștig', s.done.length ? Math.round(s.wins / s.done.length * 100) + '%' : '—', `${s.wins} din ${s.done.length} simulate cu intrare.\nEșantion prea mic pentru concluzii.`)}
+  ${kpi('Executate real', s.placed + '/' + s.intr.length, 'Recomandări intraday plasate în eToro, din cele publicate pe site (de la 02.12).')}
+  ${kpi('Deschis acum', s.open.length ? sign(pnl, ' $') : '—', s.open.map(q => q.p.ticker).join(', ') + '\nP&L nerealizat la ultima verificare.', pnl >= 0 ? 'g' : 'r')}</div>`;
+}
+
+function nextRun(h, m){
+  const now = new Date(new Date().toLocaleString('en-US', {timeZone:'Europe/Bucharest'}));
+  const t = new Date(now); t.setHours(h, m, 0, 0);
+  while (t <= now || t.getDay() % 6 === 0) t.setDate(t.getDate() + 1);
+  const min = Math.round((t - now) / 60000);
+  return min >= 1440 ? Math.floor(min/1440) + 'z ' + Math.floor(min%1440/60) + 'h' : Math.floor(min/60) + 'h ' + (min%60) + 'm';
+}
+
+const VIEWS = {
+  azi(){
+    const s = stats(), last = A.find(a => a.type === 'intraday'), sw = A.find(a => a.type === 'swing');
+    const lastRows = s.all.filter(q => q.a === last);
+    return kpis() + `<div class="row">${[['Swing',9,17],['Intraday',16,45],['Verificare',23,15]].map(([n,h,m]) => `<span class="pill" ${tip('L–V la ' + h + ':' + String(m).padStart(2,'0') + '. Sărbătorile bursei nu sunt luate în calcul.')}>⏱ ${n} în ${nextRun(h,m)}</span>`).join('')}</div>
+      ${s.open.length ? `<h2>Poziții deschise</h2><div class="grid">${s.open.map(card).join('')}</div>` : ''}
+      <h2>Ultima intraday · ${last ? day(last.date) : '—'}</h2><div class="grid">${lastRows.map(card).join('') || '<div class="card">Fără poziții.</div>'}</div>
+      <h2>Ultima swing · ${sw ? day(sw.date) : '—'}</h2><div class="card row"><span>${sw ? (sw.positions || []).length : 0} poziții</span><span class="pill" ${tip(sw?.no_trade_reason || '—')}>de ce ⓘ</span><span class="sp"></span>${sw ? `<button data-open="${esc(sw.file)}">Deschide</button>` : ''}<button data-go="watch">👀 Watch</button></div>`;
+  },
+  rezultate(){
+    const s = stats(); let sum = 0;
+    const pts = s.done.map(q => ({q, v: sum += q.x.r}));
+    let chart = '';
+    if (pts.length) {
+      const vals = [0, ...pts.map(p => p.v)], lo = Math.min(...vals) - .5, hi = Math.max(...vals) + .5;
+      const X = i => 30 + i * (560 / pts.length), Y = v => 10 + (hi - v) / (hi - lo) * 140;
+      chart = `<div class="card"><b ${tip('Suma R simulată, în ordinea analizelor (intraday).')}>Evoluție R ⓘ</b><svg viewBox="0 0 600 165">
+        <line x1="30" x2="590" y1="${Y(0)}" y2="${Y(0)}" stroke="var(--line)"/><text x="4" y="${Y(0)+4}" font-size="11" fill="var(--muted)">0R</text>
+        <polyline fill="none" stroke="var(--accent)" stroke-width="2.5" points="${vals.map((v,i) => X(i) + ',' + Y(v)).join(' ')}"/>
+        ${pts.map((p,i) => `<circle cx="${X(i+1)}" cy="${Y(p.v)}" r="7" fill="var(--${p.q.x.r > 0 ? 'green' : 'red'})" ${tip(`${day(p.q.a.date)} ${p.q.p.ticker}: ${sign(p.q.x.r,'R')}\nTotal: ${sign(p.v,'R')}`)}/>`).join('')}</svg></div>`;
+    }
+    let list = s.all.filter(q => (F.type === 'toate' || q.a.type === F.type) && (F.out === 'toate' || q.x.outcome === F.out) && q.p.ticker.toLowerCase().includes(F.q.toLowerCase()));
+    const key = {date:q => q.a.date, ticker:q => q.p.ticker, r:q => q.x.r ?? -99, pct:q => q.x.margin_pct ?? -999}[SORT[0]];
+    list.sort((u,v) => (key(u) > key(v) ? 1 : key(u) < key(v) ? -1 : 0) * SORT[1]);
+    const chips = (k, opts) => opts.map(([v,l]) => `<button class="${F[k] === v ? 'on' : ''}" data-f="${k}" data-v="${v}">${l}</button>`).join('');
+    return kpis() + chart + `<div class="row">${chips('type', [['toate','Toate'],['intraday','Intraday'],['swing','Swing']])}</div>
+      <div class="row" style="margin:6px 0">${chips('out', [['toate','Orice'],['tp','TP'],['sl','SL'],['no_entry','Neintrat'],['open','Deschis'],['pending','Neverificat']])}
+      <input id="q" placeholder="🔍 ticker" value="${esc(F.q)}" style="width:110px"><button id="csv" data-tip="Descarcă lista filtrată">⬇ CSV</button></div>
+      <div class="card tbl"><table><tr>${[['date','Data'],['ticker','Acțiune'],['','Rezultat'],['r','R'],['pct','% marjă'],['','']].map(([k,l]) => `<th ${k ? `data-sort="${k}"` : ''}>${l}${SORT[0] === k ? (SORT[1] > 0 ? ' ↑' : ' ↓') : ''}</th>`).join('')}</tr>
+      ${list.map(q => `<tr><td>${day(q.a.date)}</td><td ${tip(`${q.a.type} · ${q.p.direction}\nIntrare ${num(q.p.entry_limit)} · SL ${num(q.p.sl)} · TP ${num(q.p.tp)}`)}><b>${esc(q.p.ticker)}</b> ${q.p.direction === 'short' ? '▼' : '▲'}</td><td>${badge(q.x)}</td><td>${sign(q.x.r)}</td><td>${sign(q.x.margin_pct,'%')}</td><td><button data-open="${esc(q.a.file)}">→</button></td></tr>`).join('') || '<tr><td colspan="6">Nimic pentru acest filtru.</td></tr>'}</table></div>`;
+  },
+  analize(){
+    const a = A.find(q => q.file === SEL) || A[0];
+    if (!a) return '<div class="card">Nicio analiză.</div>';
+    const list = rows().filter(q => q.a === a);
+    const info = (l, items) => items && items.length ? `<button data-toggle="${l}">${l} (${items.length})</button>` : '';
+    const box = (l, items) => items && items.length ? `<div class="card" id="box-${l}" hidden>${items.join('<br>')}</div>` : '';
+    const ex = (a.existing || []).map(e => `<b>${esc(e.item)}</b> — ${esc(e.action)}`);
+    const gaps = (a.data_gaps || []).map(esc);
+    const src = (a.sources || []).map(s => /^https?:\/\//.test(s.url || '') ? `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title || s.url)}</a>` : esc(s.title));
+    return `<div class="row" style="flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px">${A.map(q => `<button class="${q === a ? 'on' : ''}" data-open="${esc(q.file)}" data-tip="${esc((q.positions || []).map(p => p.ticker).join(', ') || 'Fără poziții')}">${q.type === 'swing' ? '🧭' : '⚡'} ${day(q.date)} ${esc(q.time)}</button>`).join('')}</div>
+      <div class="card row"><span class="pill">${esc(a.type)}</span><span class="pill" ${tip('Model AI: ' + (a.model || '—'))}>🤖</span>
+      <span class="pill" ${tip('Valoarea contului la analiză')}>💼 ${num(a.account_usd)} $</span>${a.regime ? `<span class="pill" ${tip('Regimul pieței')}>🌡 ${esc(a.regime)}</span>` : ''}<span class="sp"></span>${link(a.notion_url, 'Notion ↗')}</div>
+      <div class="grid">${list.map(card).join('') || `<div class="card"><b>Fără poziții</b><br>${esc(a.no_trade_reason)}</div>`}</div>
+      <div class="row" style="margin:12px 0 8px">${info('Active', ex)}${info('Lipsuri', gaps)}${info('Surse', src)}</div>${box('Active', ex)}${box('Lipsuri', gaps)}${box('Surse', src)}`;
+  },
+  watch(){
+    const seen = new Map();
+    A.filter(a => a.type === 'swing').forEach(a => (a.watch || []).forEach(w => { if (!seen.has(w.ticker)) seen.set(w.ticker, {...w, date: a.date}); }));
+    return `<div class="row"><span class="m" ${tip('Candidați sub pragul BUY (1,2). Se arată ultima mențiune a fiecăruia.')}>Prag BUY 1,2 ⓘ</span></div><div class="grid" style="margin-top:10px">${[...seen.values()].sort((u,v) => (v.score ?? 0) - (u.score ?? 0)).map(w => `<div class="card" ${tip(w.trigger || '—')}><div class="row"><b>${esc(w.ticker)}</b><span class="pill m">${day(w.date)}</span><span class="sp"></span><b>${num(w.score)}</b></div><div style="height:6px;background:var(--soft);border-radius:4px;margin-top:8px"><div style="height:6px;border-radius:4px;background:var(--amber);width:${Math.min(100, (w.score || 0) / 1.2 * 100)}%"></div></div></div>`).join('')}</div>`;
+  },
+  calc(){
+    const c = CALC || {direction:'long', entry:'', sl:'', tp:'', amount:100, lev:2, comm:0.15, spread:'', night:'', nights:0};
+    CALC = c;
+    const f = (k, l, t) => `<label ${t ? `data-tip="${esc(t)}"` : ''}>${l}<input type="number" step="any" min="0" data-c="${k}" value="${esc(c[k] ?? '')}"></label>`;
+    return `<div class="card"><div class="row">${['long','short'].map(d => `<button class="${c.direction === d ? 'on' : ''}" data-dir="${d}">${d}</button>`).join('')}<span class="sp"></span>${[[100,2,'Swing 100 $ x2'],[25,5,'Intraday x5']].map(([a,l,n]) => `<button data-preset="${a},${l}">${n}</button>`).join('')}</div>
+      <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(120px,1fr));margin-top:10px">${f('entry','Intrare')}${f('sl','SL')}${f('tp','TP')}${f('amount','Sumă $')}${f('lev','Levier')}
+      ${f('comm','Comision %','Total, ca % din expunere. 0,15 e estimarea din previzualizările eToro din 01.12; verifică în eToro.')}${f('spread','Spread $/acț.','Diferența ask - bid')}${f('night','Overnight $/noapte')}${f('nights','Nopți')}</div></div><div id="calcout">${calcOut()}</div>`;
+  },
+  ghid(){
+    const g = [['SL','Stop-loss: prețul la care pierderea se oprește.'],['TP','Take-profit: ținta de profit.'],['T1','Prima țintă (+2R); apoi SL se mută la intrare.'],['R','Riscul unei poziții: distanța intrare–SL.'],['MIT','Ordin care se activează când prețul atinge nivelul.'],['Sim','Simulare: ordinul nu a fost plasat; calcul din lumânări de 5 minute, fără costuri.'],['Marjă','Banii tăi blocați; expunerea = marjă × levier.'],['Scor','Metoda swing: calitate, poziționare, timing, sector. BUY de la 1,2.']];
+    return `<div class="row">${g.map(([k,t]) => `<button data-tip="${esc(t)}">${k}</button>`).join('')}</div><div class="card" style="margin-top:12px">Atinge sau treci cu mouse-ul peste orice ⓘ. Taste 1–6: schimbă pagina.<br><span class="m">Cercetare, nu sfat financiar.</span></div>`;
+  }
+};
+
+function calcOut(){
+  const c = CALC, e = +c.entry, sl = +c.sl, tp = +c.tp, amt = +c.amount, lev = +c.lev;
+  if (!(e > 0 && sl > 0 && tp > 0 && amt > 0 && lev > 0)) return '<div class="card m">Completează intrare, SL, TP.</div>';
+  const long = c.direction === 'long';
+  if (long ? !(sl < e && tp > e) : !(sl > e && tp < e)) return '<div class="card r">SL și TP sunt pe partea greșită pentru ' + c.direction + '.</div>';
+  const exp = amt * lev, units = exp / e, comm = exp * (+c.comm || 0) / 100, spread = units * (+c.spread || 0), night = (+c.night || 0) * (+c.nights || 0), fees = comm + spread + night;
+  const loss = -units * Math.abs(e - sl) - fees, gain = units * Math.abs(tp - e) - fees;
+  const missing = [c.spread === '' && 'spread', +c.nights > 0 && c.night === '' && 'overnight'].filter(Boolean);
+  return `<div class="kpis">${kpi('La SL', sign(loss,' $'), 'Include costurile completate', 'r')}${kpi('La TP', sign(gain,' $'), 'Include costurile completate', gain >= 0 ? 'g' : 'r')}
+    ${kpi('Câștig/risc', num(gain / -loss), 'Net, după costuri')}${kpi('Costuri', num(fees) + ' $', `Comision ${num(comm)} $\nSpread ${num(spread)} $\nOvernight ${num(night)} $`)}${kpi('Expunere', num(exp) + ' $', num(units, 4) + ' unități')}</div>
+    ${missing.length ? `<div class="card a">Necompletat: ${missing.join(', ')}. Costul real e mai mare.</div>` : ''}`;
+}
+
+const page = () => PAGES.some(p => p[0] === location.hash.slice(1)) ? location.hash.slice(1) : 'azi';
+function render(){
+  $('#nav').innerHTML = PAGES.map(([k,l]) => `<button class="${page() === k ? 'on' : ''}" data-go="${k}">${l}</button>`).join('');
+  $('#app').innerHTML = VIEWS[page()]();
+  $('#tip').style.display = 'none';
+}
+const go = k => { if (page() === k) render(); else location.hash = k; };
+const find = id => rows().find(q => q.a.file + '|' + q.p.ticker === id);
+
+document.addEventListener('click', e => {
+  const t = e.target.closest('[data-tip]'); if (t) showTip(t); else $('#tip').style.display = 'none';
+  const b = e.target.closest('button,th'); if (!b) return; const d = b.dataset;
+  if (d.go) go(d.go);
+  else if (d.open) { SEL = d.open; go('analize'); }
+  else if (d.f) { F[d.f] = d.v; render(); }
+  else if (d.sort) { SORT = [d.sort, SORT[0] === d.sort ? -SORT[1] : -1]; render(); }
+  else if (d.more) { const box = b.closest('article').querySelector('.more'); const same = !box.hidden && box.dataset.k === d.more; box.hidden = same; box.dataset.k = d.more; box.textContent = find(d.id).p[d.more] || '—'; }
+  else if (d.toggle) { const box = $('#box-' + d.toggle); box.hidden = !box.hidden; }
+  else if (d.calc) { const {a, p} = find(d.calc); CALC = {direction:p.direction, entry:p.entry_limit, sl:p.sl, tp:p.tp, amount:p.amount_usd, lev:p.leverage, comm:0.15, spread:'', night:'', nights:a.type === 'swing' ? 20 : 0}; go('calc'); }
+  else if (d.copy) { const {p} = find(d.copy); const s = `${p.ticker} ${p.direction} x${p.leverage} | intrare ${p.entry_limit} | SL ${p.sl} | TP ${p.tp} | ${p.amount_usd} $`;
+    (navigator.clipboard ? navigator.clipboard.writeText(s) : Promise.reject()).then(() => b.textContent = '✓', () => b.textContent = '✕'); }
+  else if (d.dir) { CALC.direction = d.dir; render(); }
+  else if (d.preset) { [CALC.amount, CALC.lev] = d.preset.split(',').map(Number); render(); }
+  else if (b.id === 'reload') load();
+  else if (b.id === 'theme') setTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark');
+  else if (b.id === 'csv') {
+    const lines = [['data','tip','ticker','directie','intrare','sl','tp','rezultat','plasat','r','marja_pct']].concat(rows().filter(q => (F.type === 'toate' || q.a.type === F.type) && (F.out === 'toate' || q.x.outcome === F.out) && q.p.ticker.toLowerCase().includes(F.q.toLowerCase()))
+      .map(q => [q.a.date, q.a.type, q.p.ticker, q.p.direction, q.p.entry_limit, q.p.sl, q.p.tp, q.x.outcome, q.x.placed, q.x.r ?? '', q.x.margin_pct ?? '']));
+    const u = URL.createObjectURL(new Blob([lines.map(l => l.join(',')).join('\n')], {type:'text/csv'}));
+    const l = document.createElement('a'); l.href = u; l.download = 'rezultate.csv'; l.click(); setTimeout(() => URL.revokeObjectURL(u), 1000);
+  }
+});
+document.addEventListener('input', e => {
+  if (e.target.dataset.c) { CALC[e.target.dataset.c] = e.target.value; $('#calcout').innerHTML = calcOut(); }
+  else if (e.target.id === 'q') { F.q = e.target.value; render(); const q = $('#q'); q.focus(); q.setSelectionRange(q.value.length, q.value.length); }
+});
+function showTip(el){
+  const t = $('#tip'); t.textContent = el.dataset.tip; t.style.display = 'block';
+  const r = el.getBoundingClientRect(), h = t.offsetHeight, w = t.offsetWidth;
+  t.style.left = Math.max(8, Math.min(innerWidth - w - 8, r.left + r.width / 2 - w / 2)) + 'px';
+  t.style.top = (r.bottom + h + 10 > innerHeight ? r.top - h - 8 : r.bottom + 8) + 'px';
+}
+['mouseover','focusin'].forEach(n => document.addEventListener(n, e => { const el = e.target.closest('[data-tip]'); if (el) showTip(el); }));
+['mouseout','focusout'].forEach(n => document.addEventListener(n, e => { if (e.target.closest('[data-tip]')) $('#tip').style.display = 'none'; }));
+addEventListener('scroll', () => $('#tip').style.display = 'none', {passive:true});
+addEventListener('hashchange', () => { render(); scrollTo(0, 0); });
+addEventListener('keydown', e => { if (!/INPUT|SELECT/.test(e.target.tagName) && !e.ctrlKey && !e.metaKey && !e.altKey && PAGES[+e.key - 1]) go(PAGES[+e.key - 1][0]); });
+function setTheme(t){ document.documentElement.dataset.theme = t; store.set('theme', t); }
+setTheme(store.get('theme') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
+load();
+</script>
+</body>
+</html>
