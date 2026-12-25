@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-22",
+  "time": "16:45",
+  "type": "intraday",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)",
+  "account_usd": 222.73,
+  "risk_pct": 1,
+  "max_leverage": 5,
+  "positions": [
+    {
+      "ticker": "GILD",
+      "name": "Gilead Sciences",
+      "direction": "long",
+      "sector": "XLV",
+      "score_detail": null,
+      "entry_limit": 161.6,
+      "sl": 159.85,
+      "tp": 165.1,
+      "sl_pct": 1.08,
+      "tp_pct": 2.17,
+      "sl_margin_pct": 5.41,
+      "tp_margin_pct": 10.83,
+      "leverage": 5,
+      "rr": 2.0,
+      "amount_usd": 32.2,
+      "costs": "comision 0,24 $ la deschidere (≈ 0,15% din expunerea de 161,00 $, citit live din calculatorul de costuri eToro la 17:02) + ≈ 0,24–0,25 $ presupus la închidere; spread live 0,10–0,17 $ (inclus în niveluri; long: intrare la ask, ieșire la bid; calculatorul estimează spread-ul pe poziție la 0,12 $); fără overnight (0,04 $/noapte, nu se aplică – închidere în aceeași zi). Pierdere la SL 2,22 $ (≤ 1% din cont), câștig net la TP +3,00 $ (R:R după comisioane ≈ 1,35:1)",
+      "cancel_by": "2026-12-22 18:45",
+      "close_by": "2026-12-22 22:45",
+      "catalyst": "Azi (22.12) FDA a acordat aprobare accelerată pentru ZENDDMYA (anito-cel), terapia CAR-T cu o singură perfuzie a Gilead/Kite pentru mielomul multiplu recidivat sau refractar, după cel puțin 3 linii de tratament (studiul iMMagine-1; comunicatul Gilead). Terapia vine de la Arcellx, cumpărată de Gilead în 2026 pentru până la 7,8 mld. $; William Blair îi estimează un potențial de 2,8 mld. $ (Benzinga). Rivalul direct, Legend Biotech (Carvykti), scade puternic (eToro: LEGN −13,8% la 17:01). Pe eToro: GILD +3,84% la 161,64 (17:01); sănătatea +0,57% (XLV). Fără rezultate sau evenimente programate azi; data rezultatelor T4 nu e anunțată (anul trecut: 10.02).",
+      "technical": "Închidere luni 155,66; maximul din pre-market 163,37 (14:30); deschidere 160,01 (16:30) = minimul zilei → maximul zilei 162,51 (16:42) → retragere până la 160,81 (16:57) → revenire la 161,83 (17:00); VWAP ≈ 161,68 (calculat din lumânările de 1 min). Pe zile: a trecut de maximul din 15.12 (161,29); rezistențe: 163,37 (pre-market azi) și zona 166,09–166,18 (minimul și închiderea din 11.12, înainte de scăderea din 14.12). Long la VWAP, 161,60 (ask); SL 159,85 (bid) sub deschidere; TP 165,10 (bid), sub zona 166,09.",
+      "risk": "Aprobarea era așteptată (după cumpărarea Arcellx), iar eticheta e mai îngustă decât a rivalilor (după ≥ 3 linii, față de Carvykti după ≥ 1 linie – Benzinga), deci entuziasmul se poate stinge. Piața scade (SPY −0,69%, QQQ −1,69%), iar o vânzare generală poate trage în jos și sănătatea. TP-ul cere depășirea maximului din pre-market (163,37). Ordinul se execută doar dacă GILD coboară întâi la 161,60 (−0,09% de la 161,74 ask la 17:01); dacă atinge 165,10 fără retragere, ordinul nu se mai plasează. Neexecutabil acum: cash disponibil 0,32 $.",
+      "status": "în așteptare"
+    },
+    {
+      "ticker": "AMD",
+      "name": "Advanced Micro Devices",
+      "direction": "short",
+      "sector": "XLK",
+      "score_detail": null,
+      "entry_limit": 469.2,
+      "sl": 473.6,
+      "tp": 460.4,
+      "sl_pct": 0.94,
+      "tp_pct": 1.88,
+      "sl_margin_pct": 4.69,
+      "tp_margin_pct": 9.38,
+      "leverage": 5,
+      "rr": 2.0,
+      "amount_usd": 35.9,
+      "costs": "comision 0,27 $ la deschidere (≈ 0,15% din expunerea de 179,50 $, citit live din calculatorul de costuri eToro la 17:02) + ≈ 0,26–0,27 $ presupus la închidere; spread live 0,17–0,53 $ (inclus în niveluri; short: intrare la bid, SL și TP la ask; calculatorul estimează spread-ul pe poziție la 0,08 $); fără overnight (0 $; închidere în aceeași zi). Pierdere la SL 2,22 $ (≤ 1% din cont), câștig net la TP +2,83 $ (R:R după comisioane ≈ 1,27:1)",
+      "cancel_by": "2026-12-22 18:45",
+      "close_by": "2026-12-22 22:45",
+      "catalyst": "Luni (21.12), la 16:33 ET (23:33 ora României), Camera Reprezentanților a votat 331–0 Export Controls Modernization Act, votat deja de Senat duminică; legea merge la președintele Trump (StockTitan, StockAnalysis). Legea interzice licențele pentru vânzarea celor mai puternice cipuri AI pentru centre de date către China, cere notificarea Congresului cu 15 zile înainte de alte licențe pentru cipuri AI avansate și impune licențe (de regulă refuzate) pentru echipamentele de producție de cipuri vândute în China. AMD vinde în China acceleratoarele MI308 și MI325 pe baza licențelor primite în 2025–2026 (Benzinga). China promite contramăsuri (StockAnalysis). Pe eToro: AMD −7,74% la 465,88 (17:01), SMH −5,57%. Fără rezultate sau evenimente programate azi pentru AMD; data rezultatelor T4 nu e anunțată (anul trecut: 03.02).",
+      "technical": "Închidere luni 504,94; pre-market 473,50–484,01; deschidere 478,65 (16:30) = maximul zilei → sub minimul din pre-market încă din primul minut → 467,21 (16:35) → revenire la 473,05 (16:38) → maxime tot mai jos: 471,55 (16:42), 469,64 (16:47), 469,00 (16:58) → minimul zilei 464,11 (16:54); VWAP ≈ 469,07 (în scădere). Pe zile: suporturi la 460,24 (maximul din 16.12) și 455,00 (minimul din 17.12). Short pe revenirea la VWAP, 469,20 (bid); SL 473,60 (ask) peste 473,05 și 473,50; TP 460,40 (ask), chiar deasupra suportului de la 460,24.",
+      "risk": "Legea așteaptă decizia lui Trump, iar Casa Albă nu a spus dacă o semnează. O declarație (mai ales o amenințare cu veto) poate întoarce brusc semiconductorii – eveniment fără oră fixă, posibil în perioada poziției. AMD a urcat ≈ 28% în săptămâna trecută (403,71 → 518,00) și e deja −7,7% azi, deci o revenire bruscă (acoperirea pozițiilor short) e posibilă; NVDA se ține peste deschiderea de azi. La 20:00 are loc licitația de obligațiuni pe 20 de ani. Ordinul se execută doar dacă AMD revine întâi la 469,20 (+0,71% de la 465,88 bid la 17:01); dacă atinge 460,40 fără revenire, ordinul nu se mai plasează. Neexecutabil acum: cash disponibil 0,32 $.",
+      "status": "în așteptare"
+    }
+  ],
+  "no_trade_reason": null,
+  "existing": [
+    {
+      "item": "Cash disponibil 0,32 $ (valoarea contului de trading 223,16 $ la 16:46, 222,73 $ la 17:02; marjă folosită 212,95 $, practic toată în copierea seggio1)",
+      "action": "GILD și AMD (marjă totală 68,10 $) nu pot fi plasate până nu există cel puțin 68,10 $ cash liber – decizia lui Filip, fără recomandare"
+    },
+    {
+      "item": "Intraday: nicio poziție și niciun ordin intraday în eToro (citit la 16:46 și 17:02); VST long și LEN short din 21.12 nu au fost plasate și au expirat la 18:45",
+      "action": "nimic de făcut"
+    },
+    {
+      "item": "Swing: nicio poziție și niciun ordin swing; Trading_Swing_22.12.2026 (09:21): 0 ordine noi (0 locuri libere)",
+      "action": "doar menționat – gestionat de rutina swing"
+    },
+    {
+      "item": "Copy trading seggio1 (din 10.12): 54 de poziții long x1 (TQQQ, SOXX, NVDA, GOOG, AAPL, MSFT, AMZN și altele); marjă 212,95 $, PnL deschis +9,46 $ (17:02)",
+      "action": "doar menționat, fără recomandare (nu e intraday); ocupă practic tot cashul"
+    }
+  ],
+  "data_gaps": [
+    "Comisionul la închidere nu e afișat de calculatorul de costuri eToro (doar deschiderea: ≈ 0,15% din expunere); s-a presupus tot 0,15% și la închidere, deci pierderea la SL e ≤ 1% din cont (dacă nu se percepe, ≈ 1,99 $ la GILD și ≈ 1,95 $ la AMD)",
+    "Alunecarea la SL nu e inclusă în calculul riscului",
+    "VWAP-ul e calculat din lumânările eToro de 1 min (eToro nu îl afișează)",
+    "Rezultatul încrederii consumatorilor (Conference Board, publicat la 17:00) nu a fost găsit la 17:02",
+    "Poziția Casei Albe față de legea controlului exporturilor de cipuri nu e cunoscută (semnare sau veto, fără termen anunțat)",
+    "Datele rezultatelor T4 pentru GILD și AMD nu sunt anunțate (anul trecut: 10.02 și 03.02)",
+    "Minimul GILD din pre-market în lumânările eToro (149,18 la 04:00) pare o cotație eronată (apare identic și pe 17.12 și 18.12) – nu a fost folosit",
+    "Paginile CNBC (mișcările zilei, articolul despre cipuri) și Chartmill nu s-au deschis",
+    "Lumânările zilnice eToro includ pre-market și after-hours"
+  ],
+  "sources": [
+    {
+      "title": "eToro – cont, solduri, poziții, ordine, calculatorul de costuri (doar citire), cotații live și lumânări 1 min / zilnice (16:46–17:02)",
+      "url": null
+    },
+    {
+      "title": "Gilead – FDA Approves ZENDDMYA (anito-cel) for Relapsed or Refractory Multiple Myeloma (22.12.2026)",
+      "url": "https://investors.gilead.com/news/news-details/2026/FDA-Approves-ZENDDMYA-anitocabtagene-autoleucel-or-anito-cel-a-Single-Infusion-CAR-T-Cell-Therapy-for-Relapsed-or-Refractory-Multiple-Myeloma/default.aspx"
+    },
+    {
+      "title": "Benzinga – Gilead's Newly FDA-Approved Blood Cancer Cell Therapy Enters Crowded Race With Earlier-Line Rivals (22.12.2026)",
+      "url": "https://www.benzinga.com/news/fda/26/12/64372392/gileads-newly-fda-approved-blood-cancer-cell-therapy-enters-crowded-race-with-earlier-line-rivals"
+    },
+    {
+      "title": "Yahoo Finance – Legend Biotech plunges after FDA approves rival Gilead's Arcellx-developed therapy (22.12.2026)",
+      "url": "https://finance.yahoo.com/healthcare/articles/legend-biotech-plunges-fda-approves-142724507.html"
+    },
+    {
+      "title": "StockAnalysis – Nvidia falls 4.7% premarket and AMD drops 4.8% as House sends chip export curbs to Trump (22.12.2026)",
+      "url": "https://stockanalysis.com/news/chip-stocks-fall-house-export-bill/"
+    },
+    {
+      "title": "Benzinga – AMD Stock Falls: What's at Stake as AI Chip Export Bill Reaches Trump's Desk (22.12.2026)",
+      "url": "https://www.benzinga.com/markets/tech/26/12/64372128/amd-stock-falls-whats-at-stake-as-ai-chip-export-bill-reaches-trumps-desk"
+    },
+    {
+      "title": "StockTitan – Stock Market Today Live, December 22, 2026",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+    },
+    {
+      "title": "Admiral Markets – Why Is the Stock Market Down Today? Chip Bill Jolts Nasdaq (22.12.2026)",
+      "url": "https://admiralmarkets.com/analytics/traders-blog/why-is-the-stock-market-down-today-22-december-2026"
+    },
+    {
+      "title": "CNBC (preluat de NewsBeep) – Stocks making the biggest moves premarket Tuesday (22.12.2026)",
+      "url": "https://www.newsbeep.com/us/958205/"
+    },
+    {
+      "title": "Premarket Daily – Premarket movers, 22.12.2026",
+      "url": "https://premarketdaily.com/premarket-movers/"
+    },
+    {
+      "title": "mlq.ai – Elliott takes 3.26% stake in Amrize and plans board talks (22.12.2026)",
+      "url": "https://mlq.ai/news/elliott-takes-326-stake-in-amrize-and-plans-board-talks-shares-rise-5/"
+    },
+    {
+      "title": "Yahoo Finance – Stock market today, December 22 (live)",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
+    },
+    {
+      "title": "AMD – rezultatele T4 2025, anunțate pentru 03.02.2026 (calendar anual)",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1273/amd-to-report-fiscal-fourth-quarter-and-full-year-2025-financial-results"
+    },
+    {
+      "title": "Gilead – rezultatele T4 2025 din 10.02.2026 (calendar anual)",
+      "url": "https://www.gilead.com/news/news-details/2026/gilead-sciences-to-release-fourth-quarter--full-year-2025-financial-results-on-tuesday-february-10-2026"
+    }
+  ],
+  "notion_url": "https://app.notion.com/p/43e7171101038167a1a5c98e616a1e27"
+}

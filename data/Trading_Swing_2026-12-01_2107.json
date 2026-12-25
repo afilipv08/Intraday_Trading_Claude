@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-01", "time": "21:07", "type": "swing",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)",
+  "account_usd": 229.84, "amount_per_order_usd": 100, "max_leverage": 2,
+  "regime": "NEUTRAL (+1)",
+  "positions": [{
+    "ticker": "ABBV", "name": "AbbVie", "direction": "long", "sector": "XLV",
+    "score": 1.25, "score_detail": "Q +2 · P 0 · T +1 · S +2",
+    "entry_limit": 284.00, "sl": 273.20, "t1": 305.60, "tp": 316.40,
+    "sl_pct": 3.80, "tp_pct": 11.41, "sl_margin_pct": 7.61, "tp_margin_pct": 22.82,
+    "leverage": 2, "rr": 3.0, "amount_usd": 100,
+    "pnl_usd": {"sl": -7.91, "t1": 14.91, "tp": 22.52},
+    "costs": "comision 0,30 $ + spread 0,08 $; overnight 0,06 $/noapte",
+    "cancel_by": "2026-12-04 22:45", "close_by": "2027-01-14 22:45",
+    "catalyst": "Q3 2026: venituri 17,404 mld $ (+10,3%, după +10,2% în Q2), ghidaj EPS 2026 ridicat la 13,95–13,99 $; acord cu administrația SUA: scutire de tarife 3 ani.",
+    "technical": "Retragere la MA50 pe 19–20.11 care a ținut; MA50 281,30 > MA200 243,47; RSI 52,6; ATR 8,79.",
+    "risk": "Rotație din sănătate după +33% în 6 luni; evaluare ≈ 20x EPS 2026; prețul Medicare pentru Botox (2028); FOMC 09.12.",
+    "status": "în așteptare"
+  }],
+  "watch": [
+    {"ticker": "LLY", "score": 1.0, "trigger": "închidere peste 1.489,25 sau retragere la MA50 (≈ 1.292) care ține"},
+    {"ticker": "AMGN", "score": 0.95, "trigger": "volum verificabil la bounce sau poziționare ≥ +1; Q +1 până la rezultatele din februarie"},
+    {"ticker": "GILD", "score": 0.95, "trigger": "limitat de calitate (venituri +6,8%) până la următoarele rezultate"},
+    {"ticker": "TMO", "score": 0.95, "trigger": "limitat de calitate (creștere în încetinire) până la următoarele rezultate"}
+  ],
+  "no_trade_reason": null,
+  "existing": [{"item": "AMD long MIT 457,60 și MSFT short MIT 477,00 (intraday)", "action": "anulate la 21:15, neexecutate"}],
+  "data_gaps": ["Volum eToro nefiabil: criteriul de volum = 0", "Poziționare (Form 4, 13F, short interest, put/call) nepreluată: P = 0", "MA200 calculat doar pentru ABBV"],
+  "sources": [
+    {"title": "AbbVie – rezultate Q3 2026", "url": "https://news.abbvie.com/2026-10-30-AbbVie-Reports-Third-Quarter-2026-Financial-Results"},
+    {"title": "AbbVie – 10-Q Q3 2026 (SEC)", "url": "https://www.sec.gov/Archives/edgar/data/0001551152/000155115226000037/abbv-20260930.htm"},
+    {"title": "AbbVie – rezultate Q4 2025", "url": "https://news.abbvie.com/2026-02-04-AbbVie-Reports-Full-Year-and-Fourth-Quarter-2025-Financial-Results"}
+  ],
+  "notion_url": "https://app.notion.com/p/429717110103814f9455de8324a11f4d"
+}

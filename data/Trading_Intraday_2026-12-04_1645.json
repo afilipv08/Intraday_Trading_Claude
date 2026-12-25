@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-04", "time": "16:45", "type": "intraday",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)",
+  "account_usd": 217.75, "risk_pct": 1, "max_leverage": 5,
+  "positions": [
+    {
+      "ticker": "AMD", "name": "Advanced Micro Devices", "direction": "short", "sector": "XLK",
+      "score_detail": null,
+      "entry_limit": 450.00, "sl": 454.00, "tp": 442.00,
+      "sl_pct": 0.89, "tp_pct": 1.78, "sl_margin_pct": 4.44, "tp_margin_pct": 8.89,
+      "leverage": 5, "rr": 2.0, "amount_usd": 41.92,
+      "costs": "comision ≈ 0,31 $ (0,15% din expunerea de 209,60 $, rata din previzualizările eToro de pe 01.12) + spread live 0,19–0,25 $ (16:45–16:52); fără overnight (închidere în aceeași zi)",
+      "cancel_by": "2026-12-04 18:45", "close_by": "2026-12-04 22:45",
+      "catalyst": "WSJ (04.12): OpenAI a încheiat noiembrie cu venituri anualizate de ≈ 50 mld. $, practic neschimbate față de acum două luni și cu aproape 20% sub ținta internă pentru T4 (reacție slabă la GPT-6.2). Lovește tot lanțul AI (eToro, 16:51): AMD −9,2% (445,51 față de 490,43), NVDA −7,3%, SMH −5,5%, ORCL −7,5%, AVGO −6,5%, QQQ −2,1%. AMD e cel mai slab dintre marii producători de cipuri AI.",
+      "technical": "Premarket 457–470 (maxim 470,61 la 15:30); deschidere 463,24, apoi maxime descrescătoare 464,91 → 460,31 → 458,51 → 453,17 (16:42) → 451,37 → 449,80 → 447,91; minim 444,40 (16:48). VWAP ≈ 453,78. Suport zilnic 443,55 (minimul din 02.12). Short pe revenire la 450,00 (zona 449,3–450,9 spartă la 16:39–16:45, acum rezistență); SL 454,00 peste VWAP și peste 453,17; TP 442,00 sub suportul 443,55.",
+      "risk": "A coborât deja 4% în primele 18 minute și stă pe suportul de 443,55 – posibil „short covering” spre VWAP (≈ 454); volatilitate extremă (mai multe zile cu variații de 7–12% în ultimele 3 săptămâni); TP-ul cere spargerea suportului. Ordinul se execută doar dacă prețul revine întâi la 450. Neexecutabil acum: cash disponibil −0,04 $.",
+      "status": "în așteptare"
+    },
+    {
+      "ticker": "DOCU", "name": "DocuSign", "direction": "long", "sector": "XLK",
+      "score_detail": null,
+      "entry_limit": 91.80, "sl": 90.55, "tp": 94.30,
+      "sl_pct": 1.36, "tp_pct": 2.72, "sl_margin_pct": 6.81, "tp_margin_pct": 13.62,
+      "leverage": 5, "rr": 2.0, "amount_usd": 28.81,
+      "costs": "comision ≈ 0,22 $ (0,15% din expunerea de 144,05 $, rata din previzualizările eToro de pe 01.12) + spread live 0,21–0,24 $ (16:45–16:52); fără overnight (închidere în aceeași zi)",
+      "cancel_by": "2026-12-04 18:45", "close_by": "2026-12-04 22:45",
+      "catalyst": "Rezultate T3 an fiscal 2027 (03.12, după închidere): venituri 896,9 mil. $ (+9,6%), EPS non-GAAP 1,25 $ (față de 1,01 $), flux de numerar liber 330,7 mil. $ (marjă 37%), IAM 17,4% din ARR (de la 15,1%); ghidaj anual ridicat la 3,513–3,515 mld. $ (T4: 910–912 mil. $); răscumpărări 274,7 mil. $ în trimestru. Pe eToro +20,5% (92,36 față de 76,72), deși Nasdaq-100 e −2,1%.",
+      "technical": "Închidere ieri 76,68; deschidere 86,80; maxim 93,04 (16:36); retragere la 90,31 (16:39); minime crescătoare 90,61 → 90,70 → 90,86 → 91,81, revenire la 92,65 (16:49). VWAP ≈ 91,08. Long pe retragere la 91,80 (zona 91,2–92,0 de la 16:41–16:48, deasupra VWAP); SL 90,55 sub VWAP și sub minimele 90,61–90,70; TP 94,30 peste maximul zilei (93,04).",
+      "risk": "Gap de +20% într-o piață tech slabă – posibil „gap fade” spre deschidere (86,80) dacă Nasdaq continuă să scadă; spread 0,21–0,24 $ (≈ 0,25%); TP-ul cere un maxim nou al zilei (+1,4% peste 93,04). Neexecutabil acum: cash disponibil −0,04 $.",
+      "status": "în așteptare"
+    }
+  ],
+  "no_trade_reason": null,
+  "existing": [
+    {"item": "Cash disponibil −0,04 $ (valoarea contului 217,75 $; marjă folosită 228,40 $ = ABBV swing 100,00 $ + MSFT manual 128,40 $)", "action": "AMD și DOCU (marjă totală 70,73 $) nu pot fi plasate până nu se eliberează cash – decizia lui Filip, fără recomandare pentru ABBV/MSFT"},
+    {"item": "Intraday: nicio poziție și niciun ordin în așteptare în eToro (citit la 16:45); PANW long și SNOW short din 03.12 nu au fost plasate și au expirat la 18:45", "action": "nimic de făcut"},
+    {"item": "ABBV long x2, 100 $ (swing, deschis 01.12 la 284,00; la 16:45 288,15, +2,92 $; SL 273,20, TP 316,40)", "action": "doar menționat – gestionat de rutina swing (Trading_Swing_04.12.2026: păstrează)"},
+    {"item": "MSFT long x5, 99,40 $ (manual, 03.12 23:33, la 467,40) și MSFT long x2, 29,00 $ (manual, 03.12 22:50, la 466,01); la 16:45 455,85 (−12,28 $ / −1,26 $); SL 447,00, TP 517,00; fără plan în Notion", "action": "doar menționat, fără recomandare (nu sunt poziții intraday); informativ: la SL pierdere totală ≈ 24,06 $ (≈ 11% din cont)"}
+  ],
+  "data_gaps": [
+    "Comisionul eToro nu a fost citit live (prepare-trade interzis în această rulare); s-a folosit rata de 0,15% din expunere din previzualizările eToro de pe 01.12",
+    "Alunecarea la SL nu e inclusă în calculul riscului",
+    "Știri specifice AMD de azi negăsite (catalizatorul e la nivel de sector: raportul WSJ despre OpenAI)",
+    "DOCU nu are cotații pre-market pe eToro; nivelurile se bazează doar pe sesiunea de azi",
+    "Indicele de încredere al consumatorilor (Univ. Michigan, 17:00) nu era publicat la momentul analizei"
+  ],
+  "sources": [
+    {"title": "eToro – cont, poziții, ordine, cotații live și lumânări 1 min / 5 min / zilnice (16:45–16:52)", "url": null},
+    {"title": "Yahoo Finance – OpenAI revenue worries rattle AI trade, chip and neocloud stocks tumble", "url": "https://finance.yahoo.com/markets/article/openai-revenue-worries-rattles-ai-trade-chips-and-neocloud-stocks-tumble-132809991.html"},
+    {"title": "Yahoo Finance – Stock market today: Dow, S&P 500, Nasdaq mixed as OpenAI report revives AI fears, soft jobs report surprises", "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"},
+    {"title": "TipRanks – Stock Market Today, Dec. 4: Markets Await Jobs Report; OpenAI Revenue Miss Weighs on Sentiment", "url": "https://www.tipranks.com/news/stock-market-today-dec-4-markets-await-jobs-report-openai-revenue-miss-weighs-on-sentiment"},
+    {"title": "BLS – Employment Situation, noiembrie 2026", "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"},
+    {"title": "Unusual Whales – Jobs report live updates, November 2026", "url": "https://unusualwhales.com/news/jobs-report-live-updates-november-2026"},
+    {"title": "StockTitan – Docusign, rezultate T3 an fiscal 2027", "url": "https://www.stocktitan.net/news/DOCU/docusign-announces-third-quarter-fiscal-2027-financial-results-7jrvdruwr1w0.html"}
+  ],
+  "notion_url": "https://app.notion.com/p/42c717110103811a9eccd0569497a514"
+}
