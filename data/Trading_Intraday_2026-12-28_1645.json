@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-28",
+  "time": "16:45",
+  "type": "intraday",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)",
+  "account_usd": 226.48,
+  "risk_pct": 1,
+  "max_leverage": 5,
+  "positions": [
+    {
+      "ticker": "ORCL",
+      "name": "Oracle",
+      "direction": "short",
+      "sector": "XLK",
+      "score_detail": null,
+      "entry_limit": 116.6,
+      "sl": 117.55,
+      "tp": 114.7,
+      "sl_pct": 0.81,
+      "tp_pct": 1.63,
+      "sl_margin_pct": 4.07,
+      "tp_margin_pct": 8.15,
+      "leverage": 5,
+      "rr": 2.0,
+      "amount_usd": 40.5,
+      "costs": "comision 0,30 $ la deschidere (≈ 0,15% din expunerea de 202,50 $, citit live din calculatorul de costuri eToro la 16:55) + ≈ 0,31 $ presupus la închidere; spread live 0,06–0,12 $ (0,05–0,10%; inclus în niveluri; short: intrare la bid, SL și TP la ask; calculatorul estimează spread-ul pe poziție la 0,12 $); overnight 0 $ (nu se aplică – închidere în aceeași zi). Pierdere la SL 2,26 $ (≤ 1% din cont), câștig net la TP +2,70 $ (R:R după comisioane ≈ 1,20:1)",
+      "cancel_by": "2026-12-28 18:45",
+      "close_by": "2026-12-28 22:45",
+      "catalyst": "Financial Times scrie că rezultatele OpenAI pe trimestrul 4 au fost sub țintele interne: creșterea veniturilor a încetinit după rata anualizată de 50 mld. $ din vară, arderea de cash a fost de 13,5 mld. $ în ultimul trimestru, iar OpenAI plănuiește ≈ 600 mld. $ pentru infrastructură de calcul până în 2030 (Yahoo Finance/Stocktwits, 28.12). Oracle are un contract multianual de 300 mld. $ cu OpenAI, deci e expusă direct. În pre-market: ORCL −3,6%, CRWV −5,6%, NBIS −5,1% (Yahoo); TheStreet (Doug's Daily Diary) pune ORCL, CRWV, NBIS și CBRS în aceeași vânzare. Pe eToro: ORCL −3,2% la 116,15 (16:51), −3,1% la 116,26 (16:57). Fără rezultate sau evenimente programate azi: Oracle a raportat trimestrul fiscal 2 pe 14.12.2026.",
+      "technical": "Închidere joi (24.12) 120,04; sesiunea de noapte eToro a deschis la 119,20, apoi 115,00–117,23 de la 09:48 (minimul 115,00 la 09:50–09:56; în pre-market 115,52–117,23); deschidere 116,80 (16:30) = maximul sesiunii 117,44 în primul minut → maxime tot mai jos: 117,29 (16:33), 117,17 (16:34), 117,07 (16:45), 116,94 (16:46), 116,45 (16:49) → minimul sesiunii 116,00 (16:50), sub minimul din 22.12 (116,10) → revenire la 116,62 (16:54), respinsă sub VWAP (116,67 la 16:55, în scădere; calculat din lumânările eToro de 1 min). Short pe revenire: 116,60 (bid) – la VWAP, în zona de respingere 116,54–116,62; SL 117,55 (ask) peste maximul sesiunii (117,44); TP 114,70 (ask) sub minimul de noapte (115,00) și sub minimul din 23.12 (115,51).",
+      "risk": "ORCL a urcat de la 92,23 (07.12) la 127,66 (21.12), mai ales după rezultatele din 14.12, deci cumpărătorii pot apăra zona 115,00–115,51 (minimul de noapte și cel din 23.12), chiar în calea TP-ului. Raportul FT citează surse, nu cifre oficiale: o precizare de la OpenAI sau Oracle poate întoarce prețul. TP-ul cere −1,63% de la intrare (ORCL la ≈ −4,4% pe zi). Amplitudinea unei lumânări de 1 min e 0,07–0,84 $ (mediana 0,34 $) față de un SL de 0,95 $. Ordinul se execută doar dacă ORCL revine la 116,60 (+0,29% de la 116,26 bid la 16:57); dacă atinge 114,70 fără revenire, ordinul nu se mai plasează. Transparență: catalizatorul e o știre negativă despre OpenAI, concurentul direct al Anthropic (care a creat modelul care face analiza); propunerea se bazează doar pe raportul FT și pe reacția prețului ORCL. Neexecutabil acum: cash disponibil 0,32 $.",
+      "status": "în așteptare"
+    },
+    {
+      "ticker": "COIN",
+      "name": "Coinbase Global",
+      "direction": "short",
+      "sector": "XLF",
+      "score_detail": null,
+      "entry_limit": 97.6,
+      "sl": 98.55,
+      "tp": 95.7,
+      "sl_pct": 0.97,
+      "tp_pct": 1.95,
+      "sl_margin_pct": 4.87,
+      "tp_margin_pct": 9.73,
+      "leverage": 5,
+      "rr": 2.0,
+      "amount_usd": 35.45,
+      "costs": "comision 0,26 $ la deschidere (≈ 0,15% din expunerea de 177,25 $, citit live din calculatorul de costuri eToro la 16:55) + ≈ 0,27 $ presupus la închidere; spread live 0,05–0,16 $ (0,05–0,16%; inclus în niveluri; short: intrare la bid, SL și TP la ask; calculatorul estimează spread-ul pe poziție la 0,24 $); overnight 0 $ (nu se aplică – închidere în aceeași zi). Pierdere la SL 2,25 $ (≤ 1% din cont), câștig net la TP +2,93 $ (R:R după comisioane ≈ 1,30:1)",
+      "cancel_by": "2026-12-28 18:45",
+      "close_by": "2026-12-28 22:45",
+      "catalyst": "Coinbase a confirmat că hackerii au furat de Crăciun o „sumă mică” de fonduri ale companiei, printr-o eroare de procesare a depozitelor (detectată și reparată în aceeași dimineață); fondurile clienților nu au fost afectate. Lookonchain a semnalat retrageri suspecte de peste 86 mil. $, dar Coinbase nu a confirmat legătura (Benzinga, 27.12). Azi e prima sesiune după anunț. În plus, bitcoinul a coborât sub 49.000 $: 48.420 $ pe eToro la 16:57 (−2,5% față de 49.646 $). TheStreet (Doug's Daily Diary) pune COIN −3,2% pe hack și pe bitcoin, alături de MSTR, HOOD, GLXY și CRCL. Pe eToro: COIN −4,5% la 97,15 (16:55), −4,3% la 97,34 (16:57). Fără rezultate sau evenimente programate azi.",
+      "technical": "Închidere joi 101,72; noapte/pre-market 95,46–100,15 (lumânarea zilnică eToro; de la 10:04: 96,24–98,45); deschidere 98,32 (16:30) → maximul sesiunii 99,00 (16:33) → cădere la 97,02 (16:38) → maxime tot mai jos: 97,85 (16:40), 97,84 (16:45), 97,48 (16:46), 97,42 (16:50), 97,30 (16:51), 97,23 (16:53–16:54) → minimul sesiunii 96,95 (16:49); VWAP 97,67 la 16:55, în scădere (calculat din lumânările eToro de 1 min). Bitcoinul stă în intervalul 47.900–48.900 $ de la 10:00. Short pe revenire: 97,60 (bid) – sub VWAP, la nivelul maximelor de la 16:40–16:45; SL 98,55 (ask) peste maximul din pre-market (98,45) și peste deschidere (98,32); TP 95,70 (ask) peste minimul zilei (95,46) și peste minimul din 23.12 (95,20).",
+      "risk": "Depinde mult de bitcoin, care se tranzacționează non-stop; o revenire a BTC peste 49.000 $ poate ridica rapid COIN. Volatilitate mare: amplitudinea de azi e 4,9% (95,46–100,15), iar o lumânare de 1 min are 0,10–0,75 $ (mediana 0,32 $), față de un SL de 0,95 $ (0,97%). Posibile noi detalii despre hack (suma exactă, recuperarea banilor) – știre neprogramată, în orice direcție. Spread variabil (până la 0,16 $). Ordinul se execută doar dacă COIN revine la 97,60 (+0,27% de la 97,34 bid la 16:57); dacă atinge 95,70 fără revenire, ordinul nu se mai plasează. Ambele poziții sunt short: dacă Nasdaq întoarce brusc în sus (de exemplu, o detensionare cu Cuba), pot pierde împreună (−2R = −4,51 $). Neexecutabil acum: cash disponibil 0,32 $.",
+      "status": "în așteptare"
+    }
+  ],
+  "no_trade_reason": null,
+  "existing": [
+    {
+      "item": "Cash disponibil 0,32 $ (valoarea contului de trading 225,77 $ la 16:46, 226,48 $ la 16:55; marjă folosită 213,15 $, practic toată în copierea seggio1)",
+      "action": "ORCL și COIN (marjă totală 75,95 $) nu pot fi plasate până nu există cel puțin 75,95 $ cash liber – decizia lui Filip, fără recomandare"
+    },
+    {
+      "item": "Intraday: nicio poziție și niciun ordin intraday în eToro (citit la 16:46); Trading_Intraday_25.12.2026 fără poziții (bursa închisă); MSTR long și HSAI long din 24.12 nu au fost plasate și au expirat la 18:00 (ipotetic: MSTR 0R, HSAI −1R)",
+      "action": "nimic de făcut"
+    },
+    {
+      "item": "Swing: nicio poziție și niciun ordin swing; Trading_Swing_28.12.2026 (09:21): 0 ordine noi (0 locuri libere)",
+      "action": "doar menționat – gestionat de rutina swing"
+    },
+    {
+      "item": "Copy trading seggio1 (din 10.12): 54 de poziții long x1 (TQQQ, SOXX, NVDA, GOOG, AMZN, MSFT, AAPL, TSLA și altele); investit 213,00 $, valoare 226,16 $, PnL deschis +13,01 $ (16:55); stop-loss copiere 5%",
+      "action": "doar menționat, fără recomandare (nu e intraday); ORCL și COIN nu sunt în copiere"
+    }
+  ],
+  "data_gaps": [
+    "Comisionul la închidere nu e afișat de calculatorul de costuri eToro (doar deschiderea: ≈ 0,15% din expunere); s-a presupus tot 0,15% și la închidere, deci pierderea la SL e ≤ 1% din cont (dacă nu se percepe, ≈ 1,95 $ la ORCL și ≈ 1,99 $ la COIN)",
+    "Alunecarea la SL nu e inclusă în calculul riscului (la COIN poate fi mai mare: spread variabil)",
+    "VWAP-ul e calculat din lumânările eToro de 1 min (eToro nu îl afișează)",
+    "Suma exactă furată de la Coinbase nu e confirmată (Coinbase: „sumă mică”; trackerii: peste 86 mil. $)",
+    "Raportul FT despre OpenAI e citit prin rezumatul Stocktwits/Yahoo Finance (originalul FT nu a fost deschis)",
+    "Paginile Business Upturn și RaspberryTrades nu s-au deschis",
+    "Motivul creșterii ASML (+2,1%) nu e identificat; data minutelor FOMC din decembrie nu e precizată în sursă",
+    "Lumânările zilnice eToro includ sesiunea de noapte, pre-market și after-hours"
+  ],
+  "sources": [
+    {
+      "title": "eToro – cont, solduri, poziții, ordine, copiere, calculatorul de costuri (doar citire), cotații live și lumânări 1 min / zilnice (16:46–16:57)",
+      "url": null
+    },
+    {
+      "title": "Yahoo Finance – Stock market today: Dow, S&P 500, Nasdaq slip following US strike on Cuba (28.12.2026)",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"
+    },
+    {
+      "title": "Yahoo Finance (Stocktwits) – CRWV, NBIS, ORCL: OpenAI Suppliers Plunge Premarket As AI Lab Reportedly Misses Internal Q4 Target (28.12.2026)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/crwv-nbis-orcl-openai-suppliers-090457679.html"
+    },
+    {
+      "title": "TheStreet Pro – Stock Market Today: December 28, 2026",
+      "url": "https://pro.thestreet.com/stock-market-today/2026-12-28"
+    },
+    {
+      "title": "TheStreet Pro – Doug's Daily Diary, 28.12.2026",
+      "url": "https://pro.thestreet.com/dougs-daily-diary/2026-12-28#etf-action-in-the-a-m-1798465891"
+    },
+    {
+      "title": "Benzinga – Coinbase Calls Christmas Day Hack 'Small' as Blockchain Trackers Flag More Than $86 Million in Withdrawals (27.12.2026)",
+      "url": "https://benzinga.com/crypto/cryptocurrency/26/12/64442211/coinbase-calls-christmas-day-hack-small-as-blockchain-trackers-flag-more-than-86-million-in-withdrawals"
+    },
+    {
+      "title": "Benzinga – Bilibili, Strive, Anthropic And Other Big Stocks Moving Lower In Monday's Pre-Market Session (28.12.2026)",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64446708/bilibili-strive-anthropic-and-other-big-stocks-moving-lower-in-mondays-pre-market-session"
+    },
+    {
+      "title": "Benzinga – Why Cadeler Shares Are Trading Higher; Here Are 20 Stocks Moving Premarket (28.12.2026)",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64444552/why-cadeler-shares-are-trading-higher-here-are-20-stocks-moving-premarket"
+    },
+    {
+      "title": "Benzinga – MP Materials Stock Climbs as China Weighs Rare Earth Export Ban (28.12.2026)",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64448167/mp-materials-stock-climbs-as-china-weighs-rare-earth-export-ban"
+    },
+    {
+      "title": "Investing.com – Airline, cruise stocks fall premarket after U.S. attacks Cuba (28.12.2026)",
+      "url": "https://uk.investing.com/news/stock-market-news/airline-cruise-stocks-fall-premarket-after-us-attacks-cuba-5052342"
+    },
+    {
+      "title": "Quartz – Cruise and airline stocks fall after U.S. strike on Cuba (28.12.2026)",
+      "url": "https://qz.com/cruise-airline-stocks-fall-us-strike-cuba-122826"
+    },
+    {
+      "title": "MLQ.ai – ASML and STMicro fall 2% at Europe's open as Nasdaq futures slide 1.2% (28.12.2026)",
+      "url": "https://mlq.ai/news/asml-and-stmicro-fall-2-at-europes-open-as-nasdaq-futures-slide-12/"
+    },
+    {
+      "title": "GuruFocus – TSLA: Tesla-SpaceX Merger Paused, Revival Paths Emerge (28.12.2026)",
+      "url": "https://www.gurufocus.com/news/9273139/tsla-teslaspacex-merger-paused-revival-paths-emerge"
+    },
+    {
+      "title": "FX Leaders – Tesla Stock Forecast: TSLA Struggles Below $400 as FSD and Sales Improve (28.12.2026)",
+      "url": "https://www.fxleaders.com/news/2026/12/28/tesla-stock-forecast-tsla-struggles-below-400-as-fsd-and-sales-improve/"
+    },
+    {
+      "title": "Oracle – Oracle Sets the Date for its Second Quarter Fiscal Year 2027 Earnings Announcement (14.12.2026)",
+      "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx"
+    },
+    {
+      "title": "NYSE Group – calendar sărbători și închideri anticipate 2026–2028",
+      "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/default.aspx"
+    }
+  ],
+  "notion_url": "https://app.notion.com/p/44471711010381ac985cce33daa0f7ff"
+}
