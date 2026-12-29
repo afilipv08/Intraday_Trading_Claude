@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-29",
+  "time": "16:45",
+  "type": "intraday",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)",
+  "account_usd": 228.49,
+  "risk_pct": 1,
+  "max_leverage": 5,
+  "positions": [
+    {
+      "ticker": "IONQ",
+      "name": "IonQ",
+      "direction": "long",
+      "sector": "XLK",
+      "score_detail": null,
+      "entry_limit": 33.5,
+      "sl": 32.85,
+      "tp": 34.8,
+      "sl_pct": 1.94,
+      "tp_pct": 3.88,
+      "sl_margin_pct": 9.7,
+      "tp_margin_pct": 19.4,
+      "leverage": 5,
+      "rr": 2.0,
+      "amount_usd": 20.36,
+      "costs": "comision 0,15 $ la deschidere (≈ 0,15% din expunerea de 101,80 $, citit live din calculatorul de costuri eToro la 16:53) + ≈ 0,15 $ presupus la închidere; spread live 0,02–0,03 $ (≈ 0,06–0,09%; inclus în niveluri; long: intrare la ask, SL și TP la bid; calculatorul estimează spread-ul pe poziție la 0,06 $); overnight 0,03 $ (nu se aplică – închidere în aceeași zi). Pierdere la SL 2,27 $ (≤ 1% din cont), câștig net la TP +3,64 $ (R:R după comisioane ≈ 1,60:1)",
+      "cancel_by": "2026-12-29 18:45",
+      "close_by": "2026-12-29 22:45",
+      "catalyst": "S&P Dow Jones Indices a anunțat luni seara (28.12) că IonQ intră în S&P MidCap 400 înainte de deschiderea din 04.01.2027, în locul Equitable Holdings (EQH), care e preluată; fondurile care urmăresc indicele trebuie să cumpere acțiunea (24/7 Wall St). În pre-market: IONQ +6,9% (TheStreet, 15:48 ora României), +7,41% (StockTitan, 16:01). Acțiunile de calcul cuantic urcă și ele: RGTI +9,6%, QBTS +7,3% (eToro, 16:52). Pe eToro: IONQ +14,8% la 33,93 (16:54) și +14,1% la 33,73 (16:56) – cel mai mare câștig din cele ≈ 200 de acțiuni scanate. Fără rezultate sau evenimente programate azi.",
+      "technical": "Închidere 28.12: 29,56; pre-market 30,86–32,28 (maximul la 16:12); deschidere 32,27 (16:30) → maximul sesiunii 34,17 (16:36) → retragere la 32,93/32,92 (16:39–16:40) → consolidare 33,13–33,66 (16:41–16:49), deasupra VWAP → ieșire din consolidare la 34,00–34,01 (16:51–16:52). VWAP 33,40 la 16:53, în creștere (calculat din lumânările eToro de 1 min, bid). Pe graficul zilnic a trecut de maximul din 23.12 (33,14); următoarea rezistență e maximul din 22.12 (36,41). Long pe retragere: 33,50 (ask) – retestarea vârfului consolidării (33,49–33,66), chiar peste VWAP; SL 32,85 (bid) sub minimul retragerii (32,92) și sub baza consolidării (33,13); TP 34,80 (bid) peste maximul sesiunii (34,17).",
+      "risk": "Includerea în indice e un eveniment unic și deja cunoscut, pe care piața îl poate „prețui” repede; un câștig de +14–15% într-o zi poate fi vândut până la închidere. 24/7 Wall St amintește și riscul de diluare (o vânzare de acțiuni de 2 mld. $ și tranzacția Elisity de 1,3 mld. $, plătită în acțiuni); acțiunea e −29% în 2026. Volatilitate mare: o lumânare de 1 min are mediana 0,32 $ și maximul 0,74 $, față de un SL de 0,65 $. Randamentele mari (10 ani ≈ 5,06–5,10%) apasă pe acțiunile speculative. Ordinul se execută doar dacă IONQ coboară la 33,50 (−0,7% de la 33,75 ask la 16:56); dacă atinge 34,80 fără retragere, ordinul nu se mai plasează. Neexecutabil acum: cash disponibil 0,32 $.",
+      "status": "în așteptare"
+    },
+    {
+      "ticker": "ALAB",
+      "name": "Astera Labs",
+      "direction": "short",
+      "sector": "XLK",
+      "score_detail": null,
+      "entry_limit": 202.3,
+      "sl": 204.3,
+      "tp": 198.3,
+      "sl_pct": 0.99,
+      "tp_pct": 1.98,
+      "sl_margin_pct": 4.94,
+      "tp_margin_pct": 9.89,
+      "leverage": 5,
+      "rr": 2.0,
+      "amount_usd": 35.3,
+      "costs": "comision 0,26 $ la deschidere (≈ 0,15% din expunerea de 176,50 $, citit live din calculatorul de costuri eToro la 16:54) + ≈ 0,27 $ presupus la închidere; spread live 0,25–0,33 $ (0,12–0,16%; inclus în niveluri; short: intrare la bid, SL și TP la ask; calculatorul estimează spread-ul pe poziție la 0,15 $); overnight 0 $ (nu se aplică – închidere în aceeași zi). Pierdere la SL 2,27 $ (≤ 1% din cont), câștig net la TP +2,97 $ (R:R după comisioane ≈ 1,31:1)",
+      "cancel_by": "2026-12-29 18:45",
+      "close_by": "2026-12-29 22:45",
+      "catalyst": "Cipurile și echipamentele scad înaintea restricțiilor SUA mai dure la exportul de cipuri AI spre China – TheStreet (Doug's Daily Diary, 15:48 ora României): KLAC −1,5%, LRCX −1,3%, INTC −1,3%, ALAB −1,6%, AMD −1,0% în pre-market; StockTitan: ministerul chinez de externe a protestat față de legea americană, iar SMH scade (−0,83% la 16:01). ALAB e cea mai slabă din grup: −3,8% la 200,86 (eToro, 16:54) și −16,5% într-o săptămână (maximul din 21.12: 243,80); CRDO −3,0%, SMH −0,97%. Fără rezultate sau evenimente programate azi.",
+      "technical": "Închidere 28.12: 208,40 (lumânarea zilnică eToro); noapte/pre-market: maxim 210,56 (09:26), apoi 202,22–209,22; deschidere 202,55 (16:30) → maximul sesiunii 205,30 (16:32) → maxime tot mai jos: 204,55 (16:34), 204,44 (16:35), 203,90 (16:38), 203,65 (16:40), 202,56 (16:42), 201,85 (16:45), 201,68 (16:49) → minimul sesiunii 200,40 (16:47 și 16:52), sub minimele din 22.12 (201,41) și 23.12 (202,00). VWAP 202,50 la 16:53, în scădere (calculat din lumânările eToro de 1 min, bid). Short pe revenire: 202,30 (bid) – retestarea zonei rupte 201,41–202,00, chiar sub VWAP; SL 204,30 (ask; ≈ 204,00 bid) peste maximele de la 16:38–16:40 (203,65–203,90); TP 198,30 (ask; ≈ 198,00 bid) sub minimul sesiunii (200,40), deasupra minimului din 28.12 (195,00).",
+      "risk": "După −16,5% într-o săptămână, ALAB e supravândută; pe 28.12 a coborât la 195,00 și a închis la 208,40, deci cumpărătorii au apărat zona 195–201. Volatilitate mare: o lumânare de 1 min are mediana 0,81 $ și maximul 2,06 $, față de un SL de 2,00 $; spread 0,25–0,33 $. O știre bună despre relația SUA–China (armistițiul comercial expiră pe 10.01, după titlul StockAnalysis) poate întoarce brusc cipurile. Ordinul se execută doar dacă ALAB revine la 202,30 (+0,6% de la 201,00 bid la 16:56); dacă atinge 198,30 fără revenire, ordinul nu se mai plasează. Direcții opuse față de IONQ: pot pierde împreună (−2R ≈ −4,54 $) dacă IONQ își pierde avântul și cipurile revin în același timp. Neexecutabil acum: cash disponibil 0,32 $.",
+      "status": "în așteptare"
+    }
+  ],
+  "no_trade_reason": null,
+  "existing": [
+    {
+      "item": "Cash disponibil 0,32 $ (valoarea contului de trading 228,49 $ la 16:46 = cash 0,32 $ + copierea seggio1 228,17 $; calculată din datele brute eToro, instrumentele agregate au dat eroare 401)",
+      "action": "IONQ și ALAB (marjă totală 55,66 $) nu pot fi plasate până nu există cel puțin 55,66 $ cash liber – decizia lui Filip, fără recomandare"
+    },
+    {
+      "item": "Intraday: nicio poziție și niciun ordin intraday în eToro (citit la 16:46); ORCL short și COIN short din 28.12 nu au fost plasate și au expirat la 18:45 (ipotetic: ORCL 0R, COIN −1R)",
+      "action": "nimic de făcut"
+    },
+    {
+      "item": "Swing: nicio poziție și niciun ordin swing; Trading_Swing_29.12.2026 (09:21): 0 ordine noi (0 locuri libere)",
+      "action": "doar menționat – gestionat de rutina swing"
+    },
+    {
+      "item": "Copy trading seggio1 (din 10.12): 54 de poziții long x1 (TQQQ, SOXX, NVDA, GOOG, AMZN, MSFT, AAPL, TSLA și altele); marjă 212,15 $ + cash în copiere 0,44 $, PnL deschis +15,58 $ (16:46); stop-loss copiere 5%",
+      "action": "doar menționat, fără recomandare (nu e intraday); IONQ și ALAB nu sunt în copiere"
+    }
+  ],
+  "data_gaps": [
+    "Instrumentele agregate eToro (sold Trading, sumar portofoliu, poziții și ordine) au răspuns cu eroare 401; contul, pozițiile și ordinele sunt citite din rutele brute eToro (PnL și portofoliu), iar valoarea contului e calculată (eToro o poate afișa cu câțiva cenți diferit)",
+    "Comisionul la închidere nu e afișat de calculatorul de costuri eToro (doar deschiderea: ≈ 0,15% din expunere); s-a presupus tot 0,15% și la închidere, deci pierderea la SL e ≤ 1% din cont (dacă nu se percepe, ≈ 2,13 $ la IONQ și ≈ 2,00 $ la ALAB)",
+    "Alunecarea la SL nu e inclusă în calculul riscului (la ALAB poate fi mai mare: spread 0,25–0,33 $)",
+    "VWAP-ul e calculat din lumânările eToro de 1 min (eToro nu îl afișează)",
+    "Paginile CNBC (premarket movers) și FourWeekMBA nu s-au deschis; titlul StockAnalysis despre armistițiul SUA–China e citit doar din rezultatele căutării",
+    "Lista KuCoin de pre-market (EXR +58%, TKO +30%, REG +19%, DD +12,5%, HCA +6%) nu e confirmată de eToro (toate −0,3…−0,6%) și a fost ignorată",
+    "Motivul creșterii acțiunilor cyber, a lui MRNA și a lui NIO/LI nu e identificat; valorile Case-Shiller (16:00) nu au fost citite",
+    "Lumânările zilnice eToro includ sesiunea de noapte, pre-market și after-hours"
+  ],
+  "sources": [
+    {
+      "title": "eToro – cont (rute brute PnL și portofoliu), copiere, solduri, calculatorul de costuri (doar citire), cotații live și lumânări 1 min / zilnice (16:46–16:56)",
+      "url": null
+    },
+    {
+      "title": "TheStreet Pro – Doug's Daily Diary, 29.12.2026",
+      "url": "https://pro.thestreet.com/dougs-daily-diary/2026-12-29#ionq-up-intc-down-upside-downside-movers-in-the-morning-1798552135"
+    },
+    {
+      "title": "StockTitan – Stock Market Today Live, December 29, 2026",
+      "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+    },
+    {
+      "title": "24/7 Wall St – IonQ Climbs 7% as S&P Adds the Quantum Stock to the MidCap 400 (29.12.2026)",
+      "url": "https://247wallst.com/investing/2026/12/29/ionq-climbs-7-as-sp-adds-the-quantum-stock-to-the-midcap-400-after-a-29-slide-this-year-heres-what-forced-index-buying-could-mean/"
+    },
+    {
+      "title": "Investrade – Morning Preview: December 29, 2026",
+      "url": "https://investrade.com/morning-preview-december-29-2026/"
+    },
+    {
+      "title": "Sunday Night Futures – Pre-Market Preview, 29.12.2026",
+      "url": "https://www.sundaynightfutures.com/article/pre-market-preview-2026-12-29"
+    },
+    {
+      "title": "Benzinga – Professional Diversity Network, Youlife Group And Other Big Stocks Moving Lower In Tuesday's Pre-Market Session (29.12.2026)",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64473348/professional-diversity-network-youlife-group-and-other-big-stocks-moving-lower-in-tuesdays-pre-market-session"
+    },
+    {
+      "title": "StockAnalysis – China threatens countermeasures over US chip export bill as trade truce nears January 10 expiry (doar titlul)",
+      "url": "https://stockanalysis.com/news/china-countermeasures-us-chip-export-bill/"
+    },
+    {
+      "title": "Parameter – Astera Labs (ALAB) stock drops 11% after Marvell and Credo spark a chip selloff (02.12.2026, context)",
+      "url": "https://parameter.io/astera-labs-alab-stock-drops-11-after-marvell-and-credo-spark-a-chip-selloff/"
+    },
+    {
+      "title": "KuCoin – US Stock Market Notable Pre-Market Movers on December 29 (neconfirmat de eToro)",
+      "url": "https://www.kucoin.com/news/community/IONQ/6b33b705f9e3060007e8d4f1"
+    }
+  ],
+  "notion_url": "https://app.notion.com/p/44571711010381d5964ac7a3eb03d38c"
+}
