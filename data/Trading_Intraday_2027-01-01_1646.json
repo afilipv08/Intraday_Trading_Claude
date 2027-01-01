@@ -1,0 +1,48 @@
+{
+  "date": "2027-01-01",
+  "time": "16:46",
+  "type": "intraday",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)",
+  "account_usd": 220.82,
+  "risk_pct": 1,
+  "max_leverage": 5,
+  "positions": [],
+  "no_trade_reason": "Bursa SUA închisă: vineri 01.01.2027 e Anul Nou (sărbătoare NYSE). Fără candidați și fără poziții; următoarea sesiune: luni 04.01.2027, 16:30–23:00 ora României.",
+  "existing": [
+    {
+      "item": "Cash disponibil 0,38 $ (valoarea contului de trading 220,82 $ la 16:47 = cash 0,38 $ + marjă folosită 213,16 $ + PnL deschis +7,28 $)",
+      "action": "doar menționat; azi nu se propune nimic (bursa închisă). Cât timp tot capitalul e în copiere, nici rularea de luni nu poate plasa ordine intraday (pe 31.12 cele 2 poziții cereau 82,78 $ marjă) – decizia lui Filip, fără recomandare"
+    },
+    {
+      "item": "Intraday: nicio poziție și niciun ordin intraday în eToro (citit la 16:47); FCX long și CCL short din 31.12 nu au fost plasate (cash 0,32 $, necesar 82,78 $) și au expirat la 18:45 (ipotetic, după Trading_Verificare_31.12.2026: CCL +2R, FCX 0R)",
+      "action": "nimic de făcut"
+    },
+    {
+      "item": "Swing: nicio poziție și niciun ordin swing; Trading_Swing_01.01.2027 (09:21): rulare oprită – bursa închisă",
+      "action": "doar menționat – gestionat de rutina swing"
+    },
+    {
+      "item": "Copy trading seggio1 (din 10.12): 54 de poziții long x1 (TQQQ, SOXX, NVDA, GOOG, AMZN, MSFT, AAPL și altele); investit 213,00 $, valoare 220,44 $, PnL deschis +7,28 $, PnL realizat −0,66 $, cash în copiere 0,21 $ (16:47–16:48); stop-loss copiere 5%",
+      "action": "doar menționat, fără recomandare (nu e intraday); rămâne deschisă peste weekendul prelungit 01–03.01"
+    }
+  ],
+  "data_gaps": [
+    "Fără prețuri live pentru acțiunile americane: ultimele cotații eToro sunt de la închiderea din 31.12.2026, 23:00 ora României (SPY 722,50, QQQ 661,93, AAPL 336,60 bid)",
+    "Știrile de azi nu au fost analizate (bursa închisă, nu se tranzacționează)"
+  ],
+  "sources": [
+    {
+      "title": "eToro – cont, solduri, poziții, ordine, copiere și cotații SPY/QQQ/AAPL (doar citire, 16:47–16:48)",
+      "url": null
+    },
+    {
+      "title": "NYSE – Holidays & Trading Hours (New Year's Day: vineri, 01.01.2027 – închis)",
+      "url": "https://www.nyse.com/trade/hours-calendars"
+    },
+    {
+      "title": "NYSE Group Announces 2027, 2028 and 2029 Holiday and Early Closings Calendar (Business Wire, prin Morningstar)",
+      "url": "https://www.morningstar.com/news/business-wire/20261222674522/nyse-group-announces-2027-2028-and-2029-holiday-and-early-closings-calendar"
+    }
+  ],
+  "notion_url": "https://app.notion.com/p/4487171101038170b8b0d5c6da8e296b"
+}
