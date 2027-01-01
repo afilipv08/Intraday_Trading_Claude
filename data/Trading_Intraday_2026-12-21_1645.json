@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-21", "time": "16:45", "type": "intraday",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)",
+  "account_usd": 227.69, "risk_pct": 1, "max_leverage": 5,
+  "positions": [
+    {
+      "ticker": "VST", "name": "Vistra", "direction": "long", "sector": "XLU",
+      "score_detail": null,
+      "entry_limit": 146.60, "sl": 144.35, "tp": 151.10,
+      "sl_pct": 1.53, "tp_pct": 3.07, "sl_margin_pct": 7.67, "tp_margin_pct": 15.35,
+      "leverage": 5, "rr": 2.0, "amount_usd": 24.80,
+      "costs": "comision 0,18 $ la deschidere (≈ 0,15% din expunerea de 124,00 $, citit live din calculatorul de costuri eToro la 16:58) + ≈ 0,18–0,19 $ presupus la închidere; spread live 0,21–0,47 $ (inclus în niveluri; long: intrare la ask, ieșire la bid; calculatorul estimează spread-ul pe poziție la 0,39 $); fără overnight (0,03 $/noapte, nu se aplică – închidere în aceeași zi). Pierdere la SL 2,27 $ (≤ 1% din cont), câștig net la TP +3,43 $ (R:R după comisioane ≈ 1,51:1)",
+      "cancel_by": "2026-12-21 18:45", "close_by": "2026-12-21 22:45",
+      "catalyst": "Azi Vistra a anunțat (raport 8-K la SEC și comunicat) un contract pe 20 de ani prin care furnizează către Amazon 1.872 MW de la centrala nucleară Beaver Valley (din 01.01.2027, complet până la 01.01.2029), plus acorduri cu Amazon și X-energy pentru studiul de fezabilitate al unor reactoare modulare mici de până la 960 MW, cu investiții minime din partea Vistra. Prețul energiei nu a fost publicat. Pe eToro: +5,2% la 147,09 (16:58). Fără rezultate sau evenimente programate azi.",
+      "technical": "Închidere vineri 139,86; pre-market 138,71–149,54 (ultimul 146,60); deschidere 146,00 (16:30) → maximul zilei 148,95 (16:31) → minimul zilei 144,50 (16:34) → minime tot mai sus: 145,41 (16:40), 145,95 (16:46), 146,72 (16:56); ultimul maxim intermediar 147,74 (16:51); VWAP ≈ 146,58 (calculat din lumânările de 1 min, în creștere). Pe zile: peste maximul ultimelor 20 de zile (140,03 din 18.12); rezistențe 149,54 (pre-market azi) și 151,15 (05.10). Long pe retestarea VWAP la 146,60 (ask); SL 144,35 (bid) sub minimul zilei; TP 151,10 (bid), chiar sub rezistența de la 151,15.",
+      "risk": "Vestea poate fi deja în preț (149,54 în pre-market → 144,50 după deschidere), iar acțiunea e la ≈ +21% față de minimul din 14.12 (122,00). Piața pierde teren (SPY și QQQ sub VWAP), utilitățile scad (XLU −0,70%), iar spread-ul e mare și variabil (până la 0,47 $), deci SL-ul (la bid) se poate declanșa mai ușor. Ordinul se execută doar dacă VST coboară întâi la 146,60 (−0,4% de la 147,22 ask la 16:58); dacă atinge 151,10 fără retragere, ordinul nu se mai plasează. Neexecutabil acum: cash disponibil 0,32 $.",
+      "status": "în așteptare"
+    },
+    {
+      "ticker": "LEN", "name": "Lennar", "direction": "short", "sector": "XLY",
+      "score_detail": null,
+      "entry_limit": 62.40, "sl": 63.20, "tp": 60.80,
+      "sl_pct": 1.28, "tp_pct": 2.56, "sl_margin_pct": 6.41, "tp_margin_pct": 12.82,
+      "leverage": 5, "rr": 2.0, "amount_usd": 28.70,
+      "costs": "comision 0,21 $ la deschidere (≈ 0,15% din expunerea de 143,50 $, citit live din calculatorul de costuri eToro la 16:58) + ≈ 0,21–0,22 $ presupus la închidere; spread live 0,03–0,08 $ (inclus în niveluri; short: intrare la bid, SL și TP la ask; calculatorul estimează spread-ul pe poziție la 0,14 $); fără overnight (0 $; închidere în aceeași zi). Pierdere la SL 2,27 $ (≤ 1% din cont), câștig net la TP +3,25 $ (R:R după comisioane ≈ 1,43:1)",
+      "cancel_by": "2026-12-21 18:45", "close_by": "2026-12-21 22:45",
+      "catalyst": "Rezultatele fiscale T4 2026 din 16.12 (după închidere): EPS ajustat 0,79 $ vs. 1,43 $ estimat; venituri 7,65 mld. $ (−18%) vs. 8,77 mld. $; marjă brută 12,2% (compania prognozase 15,5–16,0%); comenzi noi −20%; prognoză T1: marjă brută ≈ 11%; ≈ 70.000 de livrări în 2027 (77.670 în 2026) (StockAnalysis). BofA a coborât ținta la 48 $ (de la 58 $, Underperform), RBC la 57 $ (de la 69 $) (Finexus). Azi: randamentul la 10 ani 5,00% (+0,03) și dobânda medie la ipotecile pe 30 de ani peste 7% (Schwab). Pe eToro: LEN −3,3% la 61,88 (16:58), mai slabă decât DHI și PHM (−0,9%). Nu a fost găsită o știre nouă de azi despre companie – scăderea continuă după rezultate, cu presiune din randamente. Următoarele rezultate: estimat 11.03.2027.",
+      "technical": "Închidere vineri 64,02; pre-market 63,00–64,13; deschidere 63,50 (16:30) → maximul zilei 63,84 (16:31) → maxime tot mai jos: 63,55 (16:38), 63,31 (16:41), 63,12 (16:43), 62,73 (16:49) → zona 62,42–62,54 spartă în jos la 16:53 (minimul din 16.12: 62,54; minimul din iunie 2022: 62,44) → minim 61,80 (16:56), cel mai jos nivel din iulie 2020 (lumânări săptămânale eToro); VWAP ≈ 62,66 (în scădere). Short pe retestarea zonei sparte la 62,40 (bid); SL 63,20 (ask) peste 63,12 și peste VWAP; TP 60,80 (ask), chiar deasupra minimului din iulie 2020 (60,77).",
+      "risk": "Acțiunea e foarte vândută (≈ −25% într-o lună), deci o revenire bruscă (acoperirea pozițiilor short, scăderea randamentelor) poate atinge SL-ul; ruperea sub minimul din 2022 poate fi falsă. KB Home raportează mâine (22.12) după închidere – după ieșirea din poziție. Ordinul se execută doar dacă LEN revine întâi la 62,40 (+0,8% de la 61,93 bid la 16:58); dacă atinge 60,80 fără revenire, ordinul nu se mai plasează. Neexecutabil acum: cash disponibil 0,32 $.",
+      "status": "în așteptare"
+    }
+  ],
+  "no_trade_reason": null,
+  "existing": [
+    {"item": "Cash disponibil 0,32 $ (valoarea contului de trading 229,06 $ la 16:46, 227,69 $ la 16:58; marjă folosită 212,95 $, practic toată în copierea seggio1)", "action": "VST și LEN (marjă totală 53,50 $) nu pot fi plasate până nu există cel puțin 53,50 $ cash liber – decizia lui Filip, fără recomandare"},
+    {"item": "Intraday: nicio poziție și niciun ordin intraday în eToro (citit la 16:46, 16:58 și 16:59); MU short și KMX long din 18.12 nu au fost plasate și au expirat la 18:45", "action": "nimic de făcut"},
+    {"item": "Swing: nicio poziție și niciun ordin swing; Trading_Swing_21.12.2026 (09:21): 0 ordine noi (0 locuri libere)", "action": "doar menționat – gestionat de rutina swing"},
+    {"item": "Copy trading seggio1 (din 10.12): 54 de poziții long x1 (TQQQ, SOXX, NVDA, GOOG, AAPL, MSFT, AMZN și altele); investit 213,00 $, valoare 227,37 $, PnL deschis +14,42 $ (16:58)", "action": "doar menționat, fără recomandare (nu e intraday); ocupă practic tot cashul"}
+  ],
+  "data_gaps": [
+    "Comisionul la închidere nu e afișat de calculatorul de costuri eToro (doar deschiderea: ≈ 0,15% din expunere); s-a presupus tot 0,15% și la închidere, deci pierderea la SL e ≤ 1% din cont (dacă nu se percepe, ≈ 2,09 $ la VST și ≈ 2,05 $ la LEN)",
+    "Alunecarea la SL nu e inclusă în calculul riscului",
+    "VWAP-ul e calculat din lumânările eToro de 1 min (eToro nu îl afișează)",
+    "Prețul energiei din contractul Vistra–Amazon și data următoarelor rezultate Vistra nu au fost găsite",
+    "Ora votului din Camera Reprezentanților (23:00 ora României) vine dintr-o singură sursă; alta spune doar „diseară”",
+    "Catalizatorii pentru TGT, KSS, BBY, TECK, RDDT, RKLB și RIVN nu au fost găsiți",
+    "Paginile CNBC (mișcările zilei), Swingfolio, Unusual Whales și Daily Trade Alert nu s-au deschis",
+    "Lumânările zilnice eToro includ pre-market și after-hours"
+  ],
+  "sources": [
+    {"title": "eToro – cont, solduri, poziții, ordine, calculatorul de costuri (doar citire), cotații live și lumânări 1 min / zilnice / săptămânale (16:46–16:59)", "url": null},
+    {"title": "SEC – Vistra Corp., Form 8-K: contractul cu Amazon (21.12.2026)", "url": "https://www.sec.gov/Archives/edgar/data/0001692819/000114036126048913/ef20088225_8k.htm"},
+    {"title": "SEC – Vistra, comunicat: Amazon și X-energy la Beaver Valley (21.12.2026)", "url": "https://www.sec.gov/Archives/edgar/data/0001692819/000114036126048913/ef20088225_ex99-1.htm"},
+    {"title": "StockAnalysis – Lennar Q4 profit falls 97% to $14M and misses forecasts as new orders drop 20% (16.12.2026)", "url": "https://stockanalysis.com/news/len-q4-fy2026-earnings-miss/"},
+    {"title": "Finexus – Lennar: țintele BofA și RBC (18.12.2026)", "url": "https://api.finexus.net/api/news/earnings/139660/html"},
+    {"title": "JKN – Lennar Lands on Top Losers Screener Following 0.6% Morning Retreat (21.12.2026)", "url": "https://news.jkn.co.kr/editions/english/post/1184077"},
+    {"title": "Schwab – Stock market update, open (21.12.2026)", "url": "https://www.schwab.com/learn/story/stock-market-update-open"},
+    {"title": "Yahoo Finance – Stock market today: Dow, S&P 500, Nasdaq move higher to kick off shortened Christmas trading week (21.12.2026)", "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html"},
+    {"title": "political.org – House Returns Monday for Final Votes of 2026, Taking Up AI Chip Export Controls Package (20.12.2026)", "url": "https://political.org/2026/12/20/house-returns-monday-for-final-votes-of-2026-taking-up-ai-chip-export-controls-package/"},
+    {"title": "Yahoo – The House Will Vote On Post-Nvidia Chip Export Controls On Monday (21.12.2026)", "url": "https://www.yahoo.com/news/politics/articles/house-vote-post-nvidia-chip-100002032.html"},
+    {"title": "aktiencheck – Wall Street today, 12/21: Chip law slows equipment suppliers (21.12.2026)", "url": "https://aktiencheck.de/en/artikel/wall-street-heute-21-12-2026"},
+    {"title": "JKN – Nike Touches New 52-Week Low After Wall Street Downgrades (21.12.2026)", "url": "https://news.jkn.co.kr/editions/english/post/1184048"},
+    {"title": "Futures Extend AI Rebound As Google's Gemini Helium Wows, Anthropic Stumbles Into Nasdaq 100 (21.12.2026)", "url": "https://ifttt.itbehere.com/2026/12/21/futures-extend-ai-rebound-as-googles-gemini-helium-wows-anthropic-stumbles-into-nasdaq-100/"}
+  ],
+  "notion_url": "https://app.notion.com/p/43d71711010381dcb4aaf973e2bf1f0b"
+}

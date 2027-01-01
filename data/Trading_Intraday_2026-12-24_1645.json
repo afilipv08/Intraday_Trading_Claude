@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-24",
+  "time": "16:45",
+  "type": "intraday",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)",
+  "account_usd": 230.81,
+  "risk_pct": 1,
+  "max_leverage": 5,
+  "positions": [
+    {
+      "ticker": "MSTR",
+      "name": "Strategy",
+      "direction": "long",
+      "sector": "XLK",
+      "score_detail": null,
+      "entry_limit": 64.0,
+      "sl": 63.2,
+      "tp": 65.6,
+      "sl_pct": 1.25,
+      "tp_pct": 2.5,
+      "sl_margin_pct": 6.25,
+      "tp_margin_pct": 12.5,
+      "leverage": 5,
+      "rr": 2.0,
+      "amount_usd": 29.7,
+      "costs": "comision 0,22 $ la deschidere (≈ 0,15% din expunerea de 148,50 $, citit live din calculatorul de costuri eToro la 16:59) + ≈ 0,22 $ presupus la închidere; spread live 0,02–0,03 $ (inclus în niveluri; long: intrare la ask, SL și TP la bid; calculatorul estimează spread-ul pe poziție la 0,05 $); fără overnight (0,04 $/noapte, nu se aplică – închidere în aceeași zi). Pierdere la SL 2,30 $ (≤ 1% din cont), câștig net la TP +3,26 $ (R:R după comisioane ≈ 1,42:1)",
+      "cancel_by": "2026-12-24 18:00",
+      "close_by": "2026-12-24 19:45",
+      "catalyst": "Azi (24.12) bitcoinul urcă cu ≈ 4,4% (49.081 $ pe eToro la 16:58, față de 46.991 $ la închiderea de ieri), iar acțiunile legate de cripto urcă odată cu el (Yahoo Finance: MSTR +4,2%, COIN +3,5%, HOOD +4,2% în pre-market). Strategy deține o trezorerie foarte mare de bitcoin, deci e cea mai sensibilă acțiune la prețul lui. Explicații citate azi: intrări nete de 19,82 mil. $ în ETF-urile spot de bitcoin pe 23.12, după două zile de retrageri, plus prelungirea armistițiului SUA–China și fereastra „Santa Claus rally” (TheStreet); un catalizator unic nu e confirmat. Pe eToro: MSTR +5,2% la 64,58 (16:58). Fără rezultate sau evenimente programate azi; expirarea opțiunilor pe bitcoin de pe Deribit (> 9 mld. $) e mâine la 10:00 ora României, după închiderea poziției.",
+      "technical": "Închidere miercuri 61,41; pre-market 62,58–64,27; deschidere 63,69 (16:30) → minimul zilei 62,52 (16:33) → minime tot mai sus: 63,27 (16:39), 63,31 (16:40–16:41), 63,73 (16:43), 63,76 (16:48), 63,93 (16:51), 63,95 (16:55) → maxime noi: 64,30 (16:46), 64,41 (16:53), 64,68 (16:58), peste maximul zilnic din 22.12 (64,32); VWAP 63,66 la 16:55, în creștere (calculat din lumânările eToro de 1 min). Long pe retragere: 64,00 (ask) – minimul mai sus de la 16:54–16:55 (63,95–63,98); SL 63,20 (bid) sub minimul de la 16:39 (63,27) și sub VWAP; TP 65,60 (bid), sub maximul din 23.12 (66,46).",
+      "risk": "Depinde aproape total de bitcoin (care se tranzacționează și după închiderea bursei): o întoarcere a BTC trage MSTR în jos mai tare decât bitcoinul. Volatilitate foarte mare: amplitudinea zilnică recentă ≈ 5–13% (23.12: 58,43–66,46), față de un SL de 1,25%, deci SL-ul poate fi atins de zgomot. Trend lunar negativ (−18,8% într-o lună): saltul de azi e o revenire într-o tendință descendentă. Sesiune scurtă de sărbători (închidere la 20:00), cu volum mai mic. Ordinul se execută doar dacă MSTR coboară întâi la 64,00 (−0,93% de la 64,60 ask la 16:58); dacă atinge 65,60 fără retragere, ordinul nu se mai plasează. Transparență: TheStreet leagă saltul bitcoinului din 22.12 de un studiu Anthropic (creatorul modelului care face analiza); catalizatorul de azi nu e legat de Anthropic. Neexecutabil acum: cash disponibil 0,32 $.",
+      "status": "în așteptare"
+    },
+    {
+      "ticker": "HSAI",
+      "name": "Hesai Group",
+      "direction": "long",
+      "sector": "XLY",
+      "score_detail": null,
+      "entry_limit": 18.1,
+      "sl": 17.85,
+      "tp": 18.6,
+      "sl_pct": 1.38,
+      "tp_pct": 2.76,
+      "sl_margin_pct": 6.91,
+      "tp_margin_pct": 13.81,
+      "leverage": 5,
+      "rr": 2.0,
+      "amount_usd": 27.38,
+      "costs": "comision 0,20 $ la deschidere (≈ 0,15% din expunerea de 136,90 $, citit live din calculatorul de costuri eToro la 16:59) + ≈ 0,20 $ presupus la închidere; spread live 0,02–0,03 $ (0,11–0,16%; inclus în niveluri; long: intrare la ask, SL și TP la bid; calculatorul estimează spread-ul pe poziție la 0,22 $); fără overnight (0,04 $/noapte, nu se aplică – închidere în aceeași zi). Pierdere la SL 2,30 $ (≤ 1% din cont), câștig net la TP +3,37 $ (R:R după comisioane ≈ 1,46:1)",
+      "cancel_by": "2026-12-24 18:00",
+      "close_by": "2026-12-24 19:45",
+      "catalyst": "SUA și China au prelungit armistițiul comercial cu 6 luni, până la 10.07.2027 (în loc de 10.01), cu plafonarea taxelor vamale (Benzinga, TipRanks, 24.12). Acțiunile chinezești listate în SUA din lidar și mașini electrice urcă pe această veste (TheStreet: HSAI +7,0%, XPEV +3,0%, LI +2,5% în pre-market). Hesai (senzori lidar pentru mașini) e cea mai puternică dintre ele: pe eToro +8,7% la 18,24 (16:58), +14% într-o săptămână, +34% într-o lună. Fără rezultate azi; următorul eveniment programat e adunarea generală extraordinară din 15.01.2027.",
+      "technical": "Închidere miercuri 16,81 (previousClose eToro); pre-market 16,81–18,83 (tranzacții rare; 18,83 la 04:33, cu volum mic); deschidere 17,56 (16:30) = minimul zilei → ieșire din interval la 16:35 (17,75 → 17,95) → 18,21 (16:42), peste maximul din 23.12 (17,96) → consolidare 17,98–18,21, cu trei testări ale zonei 17,98–18,00 (16:49, 16:51, 16:52) → minim mai sus 18,10 (16:55–16:56) → maxim nou 18,25 (16:58); VWAP 18,05 la 16:55 (calculat din lumânările eToro de 1 min). Long pe retragere: 18,10 (ask) – minimul mai sus de la 16:55–16:56, peste VWAP; SL 17,85 (bid) sub suportul 17,98–18,00 și sub VWAP; TP 18,60 (bid), peste maximul zilei.",
+      "risk": "A urcat deja mult (+8,7% azi, +48% de la 12,27 pe 07.12), deci sunt posibile vânzări pentru încasarea profitului înainte de Crăciun; volum mic (≈ 10.000–75.000 de acțiuni pe minut). Sensibilă la relația SUA–China: legea controlului exporturilor de cipuri (S.6088, votată 331–0) așteaptă decizia lui Trump până la 1 ianuarie – o semnare ar putea reaprinde tensiunile și ar lovi acțiunile chinezești (eveniment binar fără dată anunțată). Alunecarea la SL poate fi mai mare decât la MSTR. Ordinul se execută doar dacă HSAI coboară întâi la 18,10 (−0,93% de la 18,27 ask la 16:58); dacă atinge 18,60 fără retragere, ordinul nu se mai plasează. Ambele poziții sunt long: dacă piața întoarce brusc, pot pierde împreună (−2R = −4,60 $). Neexecutabil acum: cash disponibil 0,32 $.",
+      "status": "în așteptare"
+    }
+  ],
+  "no_trade_reason": null,
+  "existing": [
+    {
+      "item": "Cash disponibil 0,32 $ (valoarea contului de trading 230,36 $ la 16:46, 230,81 $ la 16:56; marjă folosită 213,15 $, practic toată în copierea seggio1)",
+      "action": "MSTR și HSAI (marjă totală 57,08 $) nu pot fi plasate până nu există cel puțin 57,08 $ cash liber – decizia lui Filip, fără recomandare"
+    },
+    {
+      "item": "Intraday: nicio poziție și niciun ordin intraday în eToro (citit la 16:46 și 16:56); SPCX long și HUBG short din 23.12 nu au fost plasate și au expirat la 18:45 (ipotetic 0R, fără intrare)",
+      "action": "nimic de făcut"
+    },
+    {
+      "item": "Swing: nicio poziție și niciun ordin swing; Trading_Swing_24.12.2026 (09:21): 0 ordine noi (0 locuri libere)",
+      "action": "doar menționat – gestionat de rutina swing"
+    },
+    {
+      "item": "Copy trading seggio1 (din 10.12): 54 de poziții long x1 (TQQQ, SOXX, NVDA, GOOG, AAPL, MSFT, AMZN și altele); investit 213,00 $, valoare 230,49 $, PnL deschis +17,34 $ (16:56)",
+      "action": "doar menționat, fără recomandare (nu e intraday); ocupă practic tot cashul și rămâne deschisă peste Crăciun"
+    }
+  ],
+  "data_gaps": [
+    "Comisionul la închidere nu e afișat de calculatorul de costuri eToro (doar deschiderea: ≈ 0,15% din expunere); s-a presupus tot 0,15% și la închidere, deci pierderea la SL e ≤ 1% din cont (dacă nu se percepe, ≈ 2,08 $ la MSTR și ≈ 2,10 $ la HSAI)",
+    "Alunecarea la SL nu e inclusă în calculul riscului (la HSAI poate fi mai mare: volum mai mic)",
+    "VWAP-ul e calculat din lumânările eToro de 1 min (eToro nu îl afișează)",
+    "Motivul exact al creșterii bitcoinului nu e confirmat (sursele citează intrări în ETF-uri, armistițiul SUA–China și „Santa Claus rally”); fluxurile ETF pe 24.12 nu sunt publicate",
+    "Decizia lui Trump asupra legii controlului exporturilor de cipuri (S.6088) nu e cunoscută (termen 1 ianuarie)",
+    "Paginile CNBC (mișcările din pre-market), MarketAlleys și Investing.com nu s-au deschis",
+    "Un articol (tickerspark) anunța ALGN −11% după închidere, contrazis de eToro (+0,3%) – ignorat",
+    "Lumânările zilnice eToro includ pre-market și after-hours"
+  ],
+  "sources": [
+    {
+      "title": "eToro – cont, solduri, poziții, ordine, calculatorul de costuri (doar citire), cotații live și lumânări 1 min / zilnice (16:46–16:59)",
+      "url": null
+    },
+    {
+      "title": "Yahoo Finance – Bitcoin rally lifts Coinbase, Strategy and Robinhood shares (24.12.2026)",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rally-lifts-coinbase-strategy-141405246.html"
+    },
+    {
+      "title": "TheStreet Crypto – Before the bell: Crypto turns green just in time for Christmas (24.12.2026)",
+      "url": "https://www.thestreet.com/crypto/markets/before-the-bell-crypto-turns-green-just-in-time-for-christmas"
+    },
+    {
+      "title": "AltcoinBuzz – Why Is Crypto Up Today as Bitcoin Gains Before $10B Expiry (24.12.2026)",
+      "url": "https://www.altcoinbuzz.io/why-is-crypto-up-today-bitcoin-options-expiry"
+    },
+    {
+      "title": "TheStreet Pro – Doug's Daily Diary, 24.12.2026 (mișcările din pre-market)",
+      "url": "https://pro.thestreet.com/dougs-daily-diary/2026-12-24"
+    },
+    {
+      "title": "Benzinga – Dow, S&P 500, Nasdaq Futures Rise on Trade Truce Extension With China (24.12.2026)",
+      "url": "https://www.benzinga.com/markets/equities/26/12/64426722/stock-market-today-dow-sp-500-nasdaq-futures-rise-on-trade-truce-extension-with-china-blin-spcx-ctrx-in-focus"
+    },
+    {
+      "title": "Benzinga – WhiteFiber, USA Rare Earth, REalloys And Other Big Stocks Moving Lower (24.12.2026)",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64427856/whitefiber-usa-rare-earth-realloys-and-other-big-stocks-moving-lower-in-thursdays-pre-market-session"
+    },
+    {
+      "title": "Benzinga – Why Commerce.com Shares Are Trading Higher; 20 Stocks Moving Premarket (24.12.2026)",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64426256/why-commerce-com-shares-are-trading-higher-by-over-25-here-are-20-stocks-moving-premarket"
+    },
+    {
+      "title": "Benzinga – What's Going On With CrowdStrike Stock Thursday? (24.12.2026)",
+      "url": "https://www.benzinga.com/markets/tech/26/12/64428055/whats-going-on-with-crowdstrike-stock-thursday-2"
+    },
+    {
+      "title": "TipRanks – Stock Market Today, Dec. 24 (24.12.2026)",
+      "url": "https://www.tipranks.com/news/stock-market-today-dec-24-markets-prep-for-a-holiday-shortened-trading-week"
+    },
+    {
+      "title": "OnInvest – U.S. Stock Market Overview for Today, December 24, 2026",
+      "url": "https://en.oninvest.com/article/morning-in-new-york-the-stock-market-awaits-new-signals"
+    },
+    {
+      "title": "Yahoo Finance – Stock market today, 24.12.2026 (Santa Claus rally)",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
+    },
+    {
+      "title": "Unusual Whales – Premarket brief, Christmas Eve 2026",
+      "url": "https://unusualwhales.com/news/premarket-brief-stocks-christmas-eve-2026-12-24"
+    },
+    {
+      "title": "StockAnalysis – Trump calls unanimous chip export bill a trade war risk, veto decision due by January 1 (23.12.2026)",
+      "url": "https://stockanalysis.com/news/trump-chip-export-bill-trade-war-veto/"
+    },
+    {
+      "title": "GuruFocus – Why Is XPLR Infrastructure (XIFR) Stock Up? Ares Buyout (24.12.2026)",
+      "url": "https://www.gurufocus.com/news/9270566/why-is-xplr-infrastructure-xifr-stock-up-in-premarket-trading-today-ares-buyout"
+    },
+    {
+      "title": "Finviz – Hesai Group to hold 2027 first extraordinary general meeting on January 15, 2027 – doar titlul",
+      "url": "https://finviz.com/news/435551/hesai-group-to-hold-2027-first-extraordinary-general-meeting-on-january-15-2027"
+    },
+    {
+      "title": "NYSE Group – calendar sărbători și închideri anticipate 2026–2028",
+      "url": "https://ir.theice.com/press/news-details/2025/NYSE-Group-Announces-2026-2027-and-2028-Holiday-and-Early-Closings-Calendar/"
+    }
+  ],
+  "notion_url": "https://app.notion.com/p/44071711010381249159f09bc6084618"
+}

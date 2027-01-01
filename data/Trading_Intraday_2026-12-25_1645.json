@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-25",
+  "time": "16:45",
+  "type": "intraday",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)",
+  "account_usd": 229.97,
+  "risk_pct": 1,
+  "max_leverage": 5,
+  "positions": [],
+  "no_trade_reason": "Bursa SUA închisă: vineri 25.12.2026 e Crăciun (sărbătoare NYSE). Fără candidați și fără poziții; următoarea sesiune: luni 28.12.2026, 16:30–23:00 ora României.",
+  "existing": [
+    {
+      "item": "Cash disponibil 0,32 $ (valoarea contului de trading 229,97 $ la 16:46; marjă folosită 213,15 $, practic toată în copierea seggio1)",
+      "action": "doar menționat; azi nu se propune nimic (bursa închisă)"
+    },
+    {
+      "item": "Intraday: nicio poziție și niciun ordin intraday în eToro (citit la 16:46); MSTR long și HSAI long din 24.12 nu au fost plasate și au expirat la 18:00 (ipotetic: MSTR 0R, HSAI −1R)",
+      "action": "nimic de făcut"
+    },
+    {
+      "item": "Swing: nicio poziție și niciun ordin swing; Trading_Swing_25.12.2026 (09:21): rulare oprită – bursa închisă",
+      "action": "doar menționat – gestionat de rutina swing"
+    },
+    {
+      "item": "Copy trading seggio1 (din 10.12): 54 de poziții long x1 (TQQQ, SOXX, NVDA, GOOG, AAPL, MSFT, AMZN și altele); investit 213,00 $, valoare 229,65 $, PnL deschis +16,50 $ (16:46); stop-loss copiere 5%",
+      "action": "doar menționat, fără recomandare (nu e intraday); rămâne deschisă peste zilele fără tranzacționare 25–27.12"
+    }
+  ],
+  "data_gaps": [
+    "Fără prețuri live pentru acțiunile americane: ultimele cotații eToro sunt de la închiderea din 24.12.2026, 20:00 ora României",
+    "Știrile de azi nu au fost analizate (bursa închisă, nu se tranzacționează)"
+  ],
+  "sources": [
+    {
+      "title": "eToro – cont, solduri, poziții, ordine, copiere și cotații SPY/QQQ/AAPL (doar citire, 16:46)",
+      "url": null
+    },
+    {
+      "title": "NYSE – Holidays & Trading Hours (Christmas Day: vineri, 25.12.2026 – închis)",
+      "url": "https://www.nyse.com/markets/hours-calendars"
+    }
+  ],
+  "notion_url": "https://app.notion.com/p/4417171101038130a5cee2aae346b77f"
+}

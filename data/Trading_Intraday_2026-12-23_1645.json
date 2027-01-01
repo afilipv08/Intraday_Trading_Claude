@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-23",
+  "time": "16:45",
+  "type": "intraday",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)",
+  "account_usd": 225.14,
+  "risk_pct": 1,
+  "max_leverage": 5,
+  "positions": [
+    {
+      "ticker": "SPCX",
+      "name": "SpaceX (Space Exploration Technologies)",
+      "direction": "long",
+      "sector": "XLI",
+      "score_detail": null,
+      "entry_limit": 156.6,
+      "sl": 155.1,
+      "tp": 159.6,
+      "sl_pct": 0.96,
+      "tp_pct": 1.92,
+      "sl_margin_pct": 4.79,
+      "tp_margin_pct": 9.58,
+      "leverage": 5,
+      "rr": 2.0,
+      "amount_usd": 35.8,
+      "costs": "comision 0,27 $ la deschidere (≈ 0,15% din expunerea de 179,00 $, citit live din calculatorul de costuri eToro la 16:55) + ≈ 0,27 $ presupus la închidere; spread live 0,03–0,06 $ (inclus în niveluri; long: intrare la ask, ieșire la bid; calculatorul estimează spread-ul pe poziție la 0,05 $); fără overnight (0,05 $/noapte, nu se aplică – închidere în aceeași zi). Pierdere la SL 2,25 $ (≤ 1% din cont), câștig net la TP +2,89 $ (R:R după comisioane ≈ 1,28:1)",
+      "cancel_by": "2026-12-23 18:45",
+      "close_by": "2026-12-23 22:45",
+      "catalyst": "Azi (23.12) SpaceX are mai mulți catalizatori proprii: Erste Group a ridicat recomandarea de la Hold la Buy, Dan Ives a ridicat ținta la 250 $, iar Stifel la 225 $ (MarketReader, Daily Trade Alert); Starship și-a recuperat ambele trepte după zborul 16 (Benzinga/Yahoo); New York Times scrie că SpaceX e pe cale să cumpere în 2027 cipuri Nvidia de ≈ 250 mld. $ (peste o treime din vânzările anuale estimate ale Nvidia), cu reduceri și acces prioritar (Asianet Newsable). Pe eToro: SPCX +4,75% la 157,44 (16:55), după un maxim de 158,49 (16:54). Fără rezultate sau evenimente programate azi.",
+      "technical": "Închidere marți 150,35; pre-market 150,10–153,96; deschidere 153,82 (16:30) → minimul zilei 152,02 (16:31) → minim mai sus 152,50 (16:39) → urcare continuă: a trecut la 16:51 de maximul din 21.12 (156,68, cel mai mare maxim zilnic din ultimele 30 de zile) → maximul zilei 158,49 (16:54) → 157,41 (16:56); VWAP 155,22 (16:56, în creștere; calculat din lumânările eToro de 1 min). Long pe retragerea în zona de ieșire din interval (156,00–156,68): 156,60 (ask); SL 155,10 (bid) sub VWAP și sub minimul de la 16:47 (155,19); TP 159,60 (bid), sub pragul de 160.",
+      "risk": "Creștere deja mare (+4,75% azi, +14% într-o lună), într-o săptămână de sărbători cu volum mic – posibile vânzări pentru încasarea profitului; raportul NYT poate fi citit și ca o cheltuială uriașă (un titlu de azi: „SpaceX Stock Declines Amid $250B Nvidia Chip Spending Plans”). Acțiune volatilă (listată în 2026, IPO la 135 $): amplitudinea zilnică obișnuită ≈ 4–5%, față de un SL de 0,96%, deci SL-ul poate fi atins de zgomot. Ordinul se execută doar dacă SPCX coboară întâi la 156,60 (−0,57% de la 157,50 ask la 16:55); dacă atinge 159,60 fără retragere, ordinul nu se mai plasează. Transparență: SpaceX deține xAI (fuziune din februarie 2026), concurent direct al Anthropic, care a creat modelul ce face analiza; recomandarea e long. SPCX apare și în copierea seggio1 (o poziție de 4,24 $). Neexecutabil acum: cash disponibil 0,32 $.",
+      "status": "în așteptare"
+    },
+    {
+      "ticker": "HUBG",
+      "name": "Hub Group",
+      "direction": "short",
+      "sector": "XLI",
+      "score_detail": null,
+      "entry_limit": 17.05,
+      "sl": 17.4,
+      "tp": 16.35,
+      "sl_pct": 2.05,
+      "tp_pct": 4.11,
+      "sl_margin_pct": 10.26,
+      "tp_margin_pct": 20.53,
+      "leverage": 5,
+      "rr": 2.0,
+      "amount_usd": 19.1,
+      "costs": "comision 0,14 $ la deschidere (≈ 0,15% din expunerea de 95,50 $, citit live din calculatorul de costuri eToro la 16:56) + ≈ 0,15 $ presupus la închidere; spread live 0,07–0,08 $ (≈ 0,45%; inclus în niveluri; short: intrare la bid, SL și TP la ask; calculatorul estimează spread-ul pe poziție la 0,50 $); fără overnight (0 $; închidere în aceeași zi). Pierdere la SL 2,25 $ (≤ 1% din cont), câștig net la TP +3,64 $ (R:R după comisioane ≈ 1,62:1)",
+      "cancel_by": "2026-12-23 18:45",
+      "close_by": "2026-12-23 22:45",
+      "catalyst": "Raportul 8-K semnat marți (22.12) și publicat marți seara: auditorul EY nu acceptă mandatul pentru 2026, invocând investigația contabilă în curs, înlăturarea directorilor independenți care supravegheau investigația retratărilor, dubii privind independența noilor directori și ritmul lent al remedierilor. Situațiile financiare din 2023–2024 au fost declarate semnificativ eronate (mai 2026), iar compania se așteaptă să conchidă că controlul intern nu a fost eficient în 2023–2025. Nasdaq a decis delistarea în septembrie; comisia de apel a permis listarea cu condiția conformării până la 31.12.2026, termen pe care compania spune că nu-l poate respecta. Pe 22.12 a depus o nouă cerere de amânare (condiționată de angajarea BDO până la 31.12), fără garanție – altfel tranzacționarea poate fi suspendată și acțiunea delistată. Raymond James a retrogradat azi acțiunea (Outperform → Market Perform). Pe eToro: HUBG −18,1% la 16,82 (16:55), față de 20,54 la închiderea de marți. Fără rezultate programate azi.",
+      "technical": "Închidere marți 20,54; after-hours 17,80–20,53; pre-market 16,56–18,30; deschidere 16,37 (16:30) = minimul zilei → revenire până la 17,49 (16:36) = maximul zilei → maxime tot mai jos: 17,30 (16:37), 17,27 (16:41), 17,08 (16:42), 17,04 (16:51) → oscilează în jurul VWAP (16,90 la 16:56; calculat din lumânările eToro de 1 min), cu minime la 16,50 (16:48). Short la revenirea în partea de sus a intervalului: 17,05 (bid); SL 17,40 (ask; bid ≈ 17,32) peste maximele de la 16:37–16:41; TP 16,35 (ask; bid ≈ 16,27), sub minimul zilei (16,37).",
+      "risk": "Acțiunea a scăzut deja ≈ 18%, deci o revenire bruscă (acoperirea pozițiilor short) e posibilă; după 16:52 volumul pe minut a scăzut mult. Spread mare (0,07–0,08 $), iar alunecarea la SL poate fi mai mare decât la acțiunile mari. Eveniment binar fără dată: decizia comisiei Nasdaq privind noua cerere de amânare (oricând până la 31.12) – o aprobare poate urca brusc acțiunea, o respingere poate opri tranzacționarea (poziția n-ar mai putea fi închisă la timp). TP-ul cere un minim nou sub 16,37. Ordinul se execută doar dacă HUBG revine întâi la 17,05 (+1,4% de la 16,82 bid la 16:55); dacă atinge 16,35 fără revenire, ordinul nu se mai plasează. Neexecutabil acum: cash disponibil 0,32 $.",
+      "status": "în așteptare"
+    }
+  ],
+  "no_trade_reason": null,
+  "existing": [
+    {
+      "item": "Cash disponibil 0,32 $ (valoarea contului de trading 224,95 $ la 16:46, 225,14 $ la 16:54; marjă folosită 212,95 $, practic toată în copierea seggio1)",
+      "action": "SPCX și HUBG (marjă totală 54,90 $) nu pot fi plasate până nu există cel puțin 54,90 $ cash liber – decizia lui Filip, fără recomandare"
+    },
+    {
+      "item": "Intraday: nicio poziție și niciun ordin intraday în eToro (citit la 16:46 și 16:54); GILD long și AMD short din 22.12 nu au fost plasate și au expirat la 18:45",
+      "action": "nimic de făcut"
+    },
+    {
+      "item": "Swing: nicio poziție și niciun ordin swing; Trading_Swing_23.12.2026 (09:21): 0 ordine noi (0 locuri libere)",
+      "action": "doar menționat – gestionat de rutina swing"
+    },
+    {
+      "item": "Copy trading seggio1 (din 10.12): 54 de poziții long x1 (TQQQ, SOXX, NVDA, GOOG, AAPL, MSFT, AMZN și altele, inclusiv SPCX); marjă 212,95 $, PnL deschis +11,87 $ (16:54)",
+      "action": "doar menționat, fără recomandare (nu e intraday); ocupă practic tot cashul"
+    }
+  ],
+  "data_gaps": [
+    "Comisionul la închidere nu e afișat de calculatorul de costuri eToro (doar deschiderea: ≈ 0,15% din expunere); s-a presupus tot 0,15% și la închidere, deci pierderea la SL e ≤ 1% din cont (dacă nu se percepe, ≈ 1,98 $ la SPCX și ≈ 2,10 $ la HUBG)",
+    "Alunecarea la SL nu e inclusă în calculul riscului (la HUBG poate fi mai mare: acțiune mică, spread ≈ 0,45%)",
+    "VWAP-ul e calculat din lumânările eToro de 1 min (eToro nu îl afișează)",
+    "Cifrele PIB/PCE de la 15:30 sunt din surse secundare (MarketReader), neverificate în comunicatul BEA",
+    "Vânzările de case noi (publicate la 17:00) nu au fost verificate",
+    "Decizia lui Trump asupra legii controlului exporturilor de cipuri nu e cunoscută (semnare sau veto, fără termen anunțat)",
+    "Decizia comisiei Nasdaq privind cererea de amânare a Hub Group nu e cunoscută (fără dată)",
+    "Paginile CNBC (mișcările zilei) și Investing.com nu s-au deschis (limita serviciului de citire)",
+    "Lumânările zilnice eToro includ pre-market și after-hours"
+  ],
+  "sources": [
+    {
+      "title": "eToro – cont, solduri, poziții, ordine, calculatorul de costuri (doar citire), cotații live și lumânări 1 min / zilnice (16:46–16:56)",
+      "url": null
+    },
+    {
+      "title": "Hub Group – raport 8-K (Item 4.01, schimbarea auditorului; situația Nasdaq), semnat 22.12.2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000940942/000119312526506924/d191954d8k.htm"
+    },
+    {
+      "title": "GuruFocus – HUBG Auditor EY Will Not Seek Reappointment for 2026 (23.12.2026)",
+      "url": "https://www.gurufocus.com/news/9269035/hubg-auditor-ey-will-not-seek-reappointment-for-2026"
+    },
+    {
+      "title": "Daily Trade Alert – Analyst Upgrades and Downgrades for Wednesday, 12/23",
+      "url": "https://dailytradealert.com/2026/12/23/analyst-upgrades-and-downgrades-for-wednesday-12-23/"
+    },
+    {
+      "title": "MarketReader – Semis Slip on Chip-Export Curbs; USO Extends Decline as Iran Risk Eases (23.12.2026)",
+      "url": "https://newsletter.marketreader.com/semis-slip-on-chip-export-curbs-uso-extends-decline-as-iran-risk-eases-marketreader-minute/"
+    },
+    {
+      "title": "Asianet Newsable – Nvidia, SpaceX Reportedly Draw Closer To $250B Chip Deal (23.12.2026)",
+      "url": "https://newsable.asianetnews.com/markets/nvidia-spacex-reportedly-draw-closer-to-250b-chip-deal-spcx-nvda-stocks-gain-premarket-articleshow-zz3twe7"
+    },
+    {
+      "title": "The Coin Republic – SpaceX Stock Declines Amid $250B Nvidia Chip Spending Plans (23.12.2026) – doar titlul",
+      "url": "https://www.thecoinrepublic.com/2026/12/23/spacex-stock-declines-as-250b-nvidia-chip-spending-plans-emerge/"
+    },
+    {
+      "title": "Benzinga (Yahoo Finance) – Dow, S&P 500, Nasdaq Futures Slip Overnight Amid Chip Selloff (22.12.2026, seara)",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/dow-p-500-nasdaq-futures-043431918.html"
+    },
+    {
+      "title": "OnInvest – U.S. Stock Market Overview for Today, December 23, 2026",
+      "url": "https://en.oninvest.com/article/morning-in-new-york-inflation-data-and-chipmakers-in-the-spotlight"
+    },
+    {
+      "title": "The Company Chronicle – Before the bell, 23.12.2026",
+      "url": "https://thecompanychronicle.com/story/before-the-bell-december-23-2026"
+    },
+    {
+      "title": "SquawkNews – December 23, 2026 Market LiveCast Brief",
+      "url": "https://squawknews.com/brief/livecast/2026-12-23"
+    },
+    {
+      "title": "HeyGoTrade – PCE Dec 23 and Q3 GDP, US Stocks in a Holiday Week",
+      "url": "https://www.heygotrade.com/en/news/weekly-economic-outlook-2026-12-21/"
+    },
+    {
+      "title": "Bloomberg – Musk's xAI Merger Poses Bigger Threat to OpenAI, Anthropic (03.02.2026)",
+      "url": "https://www.bloomberg.com/news/articles/2026-02-03/musk-s-xai-merger-poses-bigger-threat-to-openai-anthropic-ml758hwr"
+    }
+  ],
+  "notion_url": "https://app.notion.com/p/43f7171101038178bf95fafc939f2be5"
+}

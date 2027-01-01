@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-04",
+  "time": "09:17",
+  "type": "swing",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)",
+  "account_usd": 220.36,
+  "amount_per_order_usd": 100,
+  "max_leverage": 2,
+  "regime": null,
+  "positions": [],
+  "watch": [],
+  "no_trade_reason": "0 locuri libere (cash blocat); scanarea nu a rulat.",
+  "existing": [
+    {
+      "item": "ABBV long x2",
+      "action": "păstrează"
+    },
+    {
+      "item": "TMO MIT 685,00",
+      "action": "nu mai apare în eToro – anulat"
+    }
+  ],
+  "data_gaps": [
+    "Fișier completat ulterior (07.12.2026) din pagina Notion a analizei; detaliile complete sunt acolo"
+  ],
+  "sources": [],
+  "notion_url": "https://app.notion.com/p/42c7171101038131925bf2d912491b64"
+}

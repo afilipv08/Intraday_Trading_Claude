@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-08", "time": "16:45", "type": "intraday",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)",
+  "account_usd": 213.64, "risk_pct": 1, "max_leverage": 5,
+  "positions": [
+    {
+      "ticker": "SNOW", "name": "Snowflake", "direction": "long", "sector": "XLK",
+      "score_detail": null,
+      "entry_limit": 300.50, "sl": 297.00, "tp": 307.50,
+      "sl_pct": 1.16, "tp_pct": 2.33, "sl_margin_pct": 5.82, "tp_margin_pct": 11.65,
+      "leverage": 5, "rr": 2.0, "amount_usd": 29.21,
+      "costs": "comision 0,22 $ la deschidere (0,15% din expunerea de 146,03 $, citit live din calculatorul de costuri eToro la 16:57) + 0,22 $ presupus la închidere; spread live 0,36–0,49 $ (inclus în niveluri); fără overnight (închidere în aceeași zi). Pierdere la SL 2,14 $ (1% din cont), câștig net la TP +2,96 $",
+      "cancel_by": "2026-12-08 18:45", "close_by": "2026-12-08 22:45",
+      "catalyst": "Rotație puternică spre software după două zile de vânzări în tehnologie (vineri Nasdaq −2,4%, luni −1,5%, pe fondul veniturilor OpenAI sub așteptări și al scăderii Nvidia – Eurasia Business News, 08.12). Pe eToro, la 16:55: IGV +4,0%, SNOW +8,6% (306,50 față de 282,53), DDOG +8,8%, OKTA +8,3%, CRWD +6,8%, MSFT +3,3%, QQQ +1,1%. Fundal: rezultatele din 02.12 – venituri din produse 1,68 mld. $ (+45% an/an, a patra accelerare trimestrială la rând), retenție netă 129% (JournalArta, 07.12). Azi nu există o știre proprie SNOW – e mișcare de sector.",
+      "technical": "Pre-market 284–286 (volum mic); deschidere 284,50; consolidare 285,2–288,0 (16:30–16:40); ieșire în sus la 16:41 și urcare în trepte: 294,21 (16:44) → 298,69 (16:45) → consolidare 298,2–299,1 (16:46–16:48) → 301,04 → 304,86 (16:51) → maxim 307,08 (16:54). VWAP de la deschidere ≈ 300,1. Long pe retragere la 300,50 (VWAP + nivelul de ieșire 301,04); SL 297,00 sub VWAP și sub consolidarea 298,2–299,1; TP 307,50 peste maximul zilei (307,08).",
+      "risk": "După +8,6% în 25 de minute, fără știre proprie, retragerea poate continua sub VWAP (rotațiile din primele minute se pot inversa după-amiază); ordinul se execută doar dacă SNOW coboară întâi ≈ 2% (de la 306,88 la 300,50 ask); evaluare scumpă (≈ 19× vânzările). R:R net după comisioane ≈ 1,4:1. Neexecutabil acum: cash disponibil 1,30 $.",
+      "status": "în așteptare"
+    },
+    {
+      "ticker": "LEN", "name": "Lennar", "direction": "short", "sector": "XLY",
+      "score_detail": null,
+      "entry_limit": 76.45, "sl": 77.00, "tp": 75.35,
+      "sl_pct": 0.72, "tp_pct": 1.44, "sl_margin_pct": 3.60, "tp_margin_pct": 7.19,
+      "leverage": 5, "rr": 2.0, "amount_usd": 41.87,
+      "costs": "comision 0,31 $ la deschidere (0,15% din expunerea de 209,35 $, citit live din calculatorul de costuri eToro la 16:57) + 0,32 $ presupus la închidere; spread live 0,08–0,20 $ (inclus în niveluri); fără overnight (închidere în aceeași zi). Pierdere la SL 2,14 $ (1% din cont), câștig net la TP +2,39 $",
+      "cancel_by": "2026-12-08 18:45", "close_by": "2026-12-08 22:45",
+      "catalyst": "Toll Brothers a raportat aseară (07.12, după închidere): EPS 4,11 $ vs 4,88 $ estimat, contracte noi −15% (valoare −17%), backlog −12%, ghidaj de livrări 2027 cu 9–19% mai mic; CEO: „a meaningful slowdown in buyer demand as mortgage rates rapidly increased” (The Company Chronicle, 07.12; Unusual Whales, 08.12). Piața dă ≈ 95% șanse unei creșteri a dobânzii Fed cu 0,25 pp miercuri (CME FedWatch, citat de TipRanks); randamentul la 10 ani ≈ 5,0%. Pe eToro, la 16:55: LEN −3,2% (75,96 față de 78,57), TOL −4,8%, PHM −3,5%, DHI −2,5%, ITB −2,1%.",
+      "technical": "Pre-market 76,9–77,4; deschidere 76,80; maxim 77,56 (16:33); maxime descrescătoare 77,13 (16:36) → 76,98 (16:37) → 76,80 (16:40) → 76,49 (16:44 și 16:47) → 76,29 (16:53); minim 75,69 (16:50). Zona 76,30–76,49 (suport 16:41–16:47, spart la 16:48) e acum rezistență. VWAP ≈ 76,7. Pe zile: de la 88,40 (25.11) la ≈ 76 (−14% în 9 ședințe). Short pe revenire la 76,45; SL 77,00 (ask) peste maximul descrescător de 76,80 + spread; TP 75,35 sub minimul zilei (75,69).",
+      "risk": "Deja la minimul ultimelor săptămâni după −14% în 9 ședințe – posibil „short covering”, mai ales dacă randamentele scad; știre indirectă (rezultatele TOL; LEN raportează pe 16.12); spread variabil 0,08–0,20 $; ordinul se execută doar dacă LEN urcă întâi la 76,45 (+0,6% față de 16:55). R:R net după comisioane doar ≈ 1,1:1. Neexecutabil acum: cash disponibil 1,30 $.",
+      "status": "în așteptare"
+    }
+  ],
+  "no_trade_reason": null,
+  "existing": [
+    {"item": "Cash disponibil 1,30 $ (valoarea contului de trading 213,64 $; marjă folosită 209,13 $ = 100,00 $ ABBV swing + 109,13 $ blocați de ordinul manual UVXY)", "action": "SNOW și LEN (marjă totală 71,08 $) nu pot fi plasate până nu există cel puțin 71,08 $ cash liber – decizia lui Filip, fără recomandare"},
+    {"item": "Intraday: nicio poziție și niciun ordin intraday în eToro (citit la 16:45); SHOP long și NVDA short din 07.12 nu au fost plasate și au expirat la 18:45", "action": "nimic de făcut"},
+    {"item": "ABBV long x2, 100 $ (swing, deschis 01.12 la 284,00; la 16:45 288,55, +3,21 $; SL 273,20, TP 316,40); Trading_Swing_08.12.2026: „Păstrează”", "action": "doar menționat – gestionat de rutina swing"},
+    {"item": "UVXY short x2 MIT 24,00, 109,13 $, SL 30,00, TP 18,00 (manual, plasat 07.12 la 17:22; în așteptare; UVXY la 16:55: 20,05 bid, −6,3% azi)", "action": "doar menționat, fără recomandare (nu e ordin intraday); blochează 109,13 $"}
+  ],
+  "data_gaps": [
+    "Comisionul la închidere nu e afișat de calculatorul de costuri eToro (doar deschiderea: 0,15% din expunere); s-a presupus tot 0,15% și la închidere, deci pierderea la SL e ≤ 1% din cont (dacă nu se percepe, ≈ 1,92 $ la SNOW și ≈ 1,82 $ la LEN)",
+    "Alunecarea la SL nu e inclusă în calculul riscului",
+    "Nicio știre proprie de azi pentru SNOW (mișcare de sector)",
+    "Articolul Bloomberg „Cybersecurity Stocks Are a Rare Haven in Tech Selloff” (08.12) și paginile Kalkine, Chartmill și Investing.com de azi nu au putut fi citite (blocate sau limitate pentru serviciul de citire)",
+    "Cifrele pre-market din Eurasia Business News pentru TKO (+22%), RL, COHR, SRE nu se potrivesc cu eToro – ignorate"
+  ],
+  "sources": [
+    {"title": "eToro – cont, solduri, poziții, ordine, istoric tranzacții, calculatorul de costuri (doar citire), cotații live și lumânări 1 min / 5 min / zilnice (16:45–16:58)", "url": null},
+    {"title": "The Company Chronicle – Toll Brothers sinks 9% late: orders fall 15% and it plans up to 19% fewer homes in 2027 (07.12.2026)", "url": "https://thecompanychronicle.com/story/toll-brothers-q4-miss-orders-fall-15-percent-2027-deliveries-cut-stock-falls-9-percent-december-7-2026"},
+    {"title": "Unusual Whales – Stocks rise before the bell; Toll Brothers falls 6.3% after its quarterly report (08.12.2026)", "url": "https://unusualwhales.com/news/premarket-brief-stocks-toll-brothers-autozone-2026-12-08"},
+    {"title": "TipRanks – Stock Market Today, Dec. 8: Markets Focus on Fed’s Interest Rate Decision", "url": "https://www.tipranks.com/news/stock-market-today-dec-8-markets-focus-on-feds-interest-rate-decision"},
+    {"title": "Eurasia Business News – Stock Market Today, December 8, 2026: Futures Rise Before the Fed Meeting After Two Tech Sell-Offs", "url": "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-futures-rise-before-the-fed-meeting-after-two-tech-sell-offs/"},
+    {"title": "Yahoo Finance – Stock market today, Tuesday Dec. 8 (live)", "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"},
+    {"title": "JournalArta – Snowflake Stock Tops S&P 500 in 2026 on AI Growth Ahead of 2027 (07.12.2026)", "url": "https://journalarta.com/en/2026/12/07/snowflake-stock-tops-sp-500-2026-ai-growth-2027"},
+    {"title": "Stock Titan – Earnings calendar, week of December 7, 2026", "url": "https://www.stocktitan.net/articles/earnings-calendar-week-of-december-7-2026"},
+    {"title": "Briefs – Lennar sets Q4 2026 earnings release for Dec 16", "url": "https://www.briefs.co/news/lennar-sets-q4-2026-earnings-release-for-dec-16-call-on-dec/"},
+    {"title": "BLS – calendar decembrie 2026", "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"}
+  ],
+  "notion_url": "https://app.notion.com/p/4307171101038163a350d8a06f49b7ac"
+}

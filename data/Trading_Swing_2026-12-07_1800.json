@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-07",
+  "time": "18:00",
+  "type": "swing",
+  "model": "Claude Opus 5.5 (claude-opus-5-5)",
+  "account_usd": null,
+  "amount_per_order_usd": 100,
+  "max_leverage": 2,
+  "regime": "NEUTRAL la limită (−1 / −2)",
+  "positions": [],
+  "watch": [
+    {
+      "ticker": "REGN",
+      "score": 1.0,
+      "trigger": "închidere peste 1.022,24 cu volum ≥ 1,5×. Opțiune manuală: MIT 1025 · SL 954,60 · TP 1236,20"
+    },
+    {
+      "ticker": "ULTA",
+      "score": 0.7,
+      "trigger": "Q ≥ +1 la rezultatele Q4 sau 2 cumpărări de insideri"
+    },
+    {
+      "ticker": "BIIB",
+      "score": 0.53,
+      "trigger": "RSI sub 72 cu revenire la 270–280 care ține"
+    },
+    {
+      "ticker": "CLX",
+      "score": null,
+      "trigger": "MA50 > MA200 și breakout peste 114,54 cu volum ≥ 1,5×"
+    }
+  ],
+  "no_trade_reason": "Niciun candidat nu atinge pragul BUY 1,2.",
+  "existing": [
+    {
+      "item": "ABBV long x2",
+      "action": "păstrează"
+    }
+  ],
+  "data_gaps": [
+    "Fișier completat ulterior (07.12.2026) din pagina Notion a analizei; detaliile complete sunt acolo"
+  ],
+  "sources": [],
+  "notion_url": "https://app.notion.com/p/42f717110103818d961ddb37fdc1cab2"
+}
